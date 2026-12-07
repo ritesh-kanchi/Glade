@@ -64,8 +64,8 @@ The published run used an Apple M4 Max (16 cores, 64 GB) on AC power, macOS
 ## Running
 
 ```sh
-git clone https://github.com/ritesh-kanchi/glade.git
-cd glade
+git clone https://github.com/ritesh-kanchi/Glade.git
+cd Glade
 python3 -m pip install -r scripts/requirements.txt
 scripts/reproduce.sh                 # full run, about 15 minutes
 scripts/reproduce.sh --quick         # one run per check, about 4 minutes

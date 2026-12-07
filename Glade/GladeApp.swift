@@ -160,7 +160,7 @@ struct GladeCommands: Commands {
 
         // Help: there's no help book; the guide lives with the project.
         CommandGroup(replacing: .help) {
-            Button("Glade Help") { openURL(URL(string: "https://github.com/ritesh-kanchi/glade#readme")!) }
+            Button("Glade Help") { openURL(URL(string: "https://github.com/ritesh-kanchi/Glade#readme")!) }
         }
 
         // File

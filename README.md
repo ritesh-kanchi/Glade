@@ -4,30 +4,47 @@
 
 # Glade
 
-Glade is a native app for **qualitative coding of interview studies** on
-macOS, iPadOS, and iPhone. Transcript preparation, coding, codebook upkeep, and
-team review happen in one window. The AI help runs on Apple's **on-device
-model** by default, so transcripts protected by an IRB protocol don't have to
-leave the researcher's machine.
+Glade is an AI-assisted native Mac, iPad, and iPhone app for **coding interview
+transcripts**. It unifies the coding process: turning a recording into a
+clean, speaker-labeled transcript, coding it, keeping the codebook up to date,
+and working through disagreements with your team.
+
+When a definition changes, Glade lists every excerpt it affects so nothing goes
+stale. On request, an AI assistant suggests whether each one still fits and
+explains why; the judgment and analysis stay with the researcher. The AI runs
+on Apple's **on-device model** by default, or on a model the researcher
+chooses. Teams collaborate over iCloud, and Glade never sends un-anonymized
+text to the cloud.
 
 ## Why
 
-Interview analysis ends in *coding*: marking passages ("excerpts") with labels
-("codes") defined in a codebook that keeps changing. Each time a definition
-changes, earlier coding may no longer fit, and the only way to know is to
-re-read every excerpt. Commercial tools add AI help by sending transcripts to
-a cloud provider, which many IRB protocols don't allow. Team coding usually
-means exporting files and comparing them in meetings.
+Interview studies in HCI, education, and health end in **coding**. A
+researcher reads each transcript and marks passages (excerpts) with labels
+(codes), defined in a **codebook** that keeps changing as the analysis goes on.
+Every time a definition is narrowed, merged, or rewritten, earlier coding may
+no longer fit, and the only way to find out is to re-read every affected
+excerpt. Three other costs pile on top:
 
-Glade combines three things no single tool offered:
+- **Preparation is a separate job:** transcribing, labeling speakers, and
+  fixing errors, usually in a different tool.
+- **Team coding is brittle:** coders export files and compare them in
+  meetings, where disagreements are easy to miss.
+- **AI help conflicts with IRB protocols:** built-in AI features send
+  transcripts to the vendor's cloud.
 
-1. **On-device AI by default,** with an explicit per-project rule for what may
-   leave the device.
-2. **Team coding on one shared codebook,** with disagreements shown in place
-   instead of exported files.
-3. **A review queue after every codebook change** that lists each affected
-   excerpt. An assistant can suggest "still fits" or "no longer fits" with a
-   reason; the researcher decides.
+Existing tools cover parts of this. ATLAS.ti has a mature coding interface but
+runs its AI in the vendor's cloud; QualCoder is free and local but hard to set
+up and offers no help keeping the codebook current; a frontier model such as
+Claude is strong but needs the transcript in the cloud and has no shared
+codebook. The fast tools also tend to **decide the themes for you**, handing
+back a finished-looking codebook from a single interview. No single tool
+combines all four of these, which is what Glade does:
+
+1. On-device or self-hosted AI by default, with explicit per-project rules for
+   what may leave the device.
+2. Collaborative coding on one shared codebook.
+3. A review step after a codebook change that lists every affected excerpt.
+4. AI that suggests and explains, while the researcher makes every decision.
 
 The full design (goals, privacy architecture, the alternatives considered and
 why they lost, and what the platform checks found) is in
@@ -35,20 +52,33 @@ why they lost, and what the platform checks found) is in
 
 ## Features
 
-- **Import** a text transcript (`Speaker: text` lines) or an **audio
-  recording**. Audio is transcribed and split by speaker on the device
-  (SpeechAnalyzer + FluidAudio, with bundled models; it never downloads).
-- **Anonymize before sharing:** a name tagger, patterns, and the on-device
-  model flag direct and indirect identifiers. The uploader reviews them and
-  confirms before anything can sync.
-- **Code** excerpts, write notes, and get **code suggestions** ranked by an
-  on-device embedding shortlist.
-- **Merge, rename, and redefine** codes with full undo. A redefinition queues
-  every affected excerpt for review, with optional model verdicts.
-- **Compare coders:** an individual / all-coders view, disagreements, and
-  resolution.
-- **Optional outside model:** any OpenAI-compatible endpoint (for example, a
-  model on a lab server), only if the project's policy allows it and only for
+- **Import** a text transcript or an **audio recording**. Audio is transcribed
+  on the device by Apple's SpeechAnalyzer, and FluidAudio works out who is
+  speaking, both with bundled models; import never downloads anything.
+  Because speaker separation is the least reliable step, Glade asks for the
+  number of speakers, runs separation three times and keeps the run that best
+  matches pauses, and reassigns short stray segments. You then fix errors
+  while playing the audio line by line.
+- **Anonymize before sharing:** Apple's name tagger, regular-expression
+  patterns, and the on-device model flag direct identifiers (names,
+  institutions, emails) and indirect ones ("the only statistics lecturer at a
+  tribal college"). The uploader reviews every flag, can add missed ones, and
+  confirms.
+- **Code in one window:** transcript, codebook, notes, and coder views. Code
+  suggestions come from a 12-code shortlist picked by Apple's text embeddings
+  (`NLContextualEmbedding`), which the on-device model ranks and explains.
+- **Keep the codebook current:** merge relabels every coding at once, with no
+  model call, and can be undone. Redefine puts every coding of that code into
+  a **review queue**; if you ask, the assistant adds "still fits" or "no longer
+  fits", an optional better code, and a one-line reason. The assistant never
+  codes on its own and never runs unless asked.
+- **Collaborate over iCloud (CloudKit):** switch between your codings and
+  everyone's, list disagreements, and filter by several codes to see how they
+  overlap.
+- **Choose the model:** Apple's on-device Foundation Models by default, or, if
+  the project's policy allows it, any OpenAI-compatible endpoint (LM Studio,
+  Ollama, vLLM, or a hosted API), plugged in through the Foundation Models
+  provider API (`LanguageModel`). An outside model only ever receives
   anonymized text.
 
 ## Privacy boundary
@@ -64,50 +94,130 @@ re-checks the project's policy first.
 ## Results
 
 All numbers below come from one run of `scripts/reproduce.sh` on an Apple M4
-Max (64 GB, macOS 27.3, Xcode 27.3). Every workload is synthetic and committed.
-Model-backed checks ran 3 times, audio import 5 times, and each timing 20
-times; the figures show every run. The raw measurements, logs, vector PDFs, and
-full tables are in
-[`results/2026-12-07-m4-max/`](results/2026-12-07-m4-max/summary.md) (see its
-[notes](results/2026-12-07-m4-max/NOTES.md)). To rerun them, see **[Reproducing the results](docs/REPRODUCING.md)**.
+Max (64 GB RAM), macOS 27.3, Xcode 27.3, and Swift 6.4.4. Every workload is
+synthetic and committed, and no IRB-protected data was used. Checks that use
+the model ran 3 times, audio import 5 times, and each speed target 20 times;
+every figure shows every run. Each check has a non-AI comparison: rule-based
+detectors without the model, structured output without Glade's plain-text
+retry, a bag-of-words "hashing" embedding, and a deterministic keyword-rule
+fake model. The raw per-item measurements, logs, vector PDFs, and full tables
+are in [`results/2026-12-07-m4-max/`](results/2026-12-07-m4-max/summary.md)
+(see its [notes](results/2026-12-07-m4-max/NOTES.md)). To rerun them, see
+**[Reproducing the results](docs/REPRODUCING.md)**.
 
-**Anonymizer.** The name tagger and patterns together catch 20 of 29 planted
-identifiers but only 1 of the 9 indirect ones: unique roles, relationships, and places
-that identify someone without naming them. Adding the on-device model raises this to 28 of 29 in each of
-3 runs, including every direct identifier. The one miss, in every run, is
-"the converted grain elevator on the north side of campus".
+### Anonymizer: the on-device model is what catches indirect identifiers
 
-![Figure 1: Anonymizer recall by detector](results/2026-12-07-m4-max/figures/fig1-anonymizer-recall.png)
+![Figure 1: Identifiers caught by each detector, out of 29 (20 direct, 9 indirect).](results/2026-12-07-m4-max/figures/fig1-anonymizer-recall.png)
 
-**Sensitive content.** With guided generation alone, the on-device model
-declines 9 of 30 synthetic sensitive excerpts, mostly about substance use and
-abuse. Glade retries a declined request once as text generation, validated
-against the same schema, and gets an answer for all 30, in all 3 runs, with no
-invalid replies.
+| Detector | Caught (of 29) | Direct (of 20) | Indirect (of 9) |
+| --- | --- | --- | --- |
+| Name tagger | 12 | 11 | 1 |
+| Patterns | 8 | 8 | 0 |
+| Name tagger + patterns (no model) | 20 | 19 | 1 |
+| On-device model alone (3 runs) | 22–23 | 14–15 | 8 |
+| **All three** (3 runs) | **28** | **20** | **8** |
 
-![Figure 2: On-device declines on sensitive excerpts](results/2026-12-07-m4-max/figures/fig2-safety-declines.png)
+Neither half is enough alone. The rule-based detectors find almost every
+direct identifier but only 1 of 9 indirect ones; the model finds 8 of 9
+indirect ones but misses a quarter of the direct ones. One identifier got past
+all three in every run: "the converted grain elevator on the north side of
+campus."
 
-**Code shortlist.** The model sees 12 of the codebook's codes, picked by
-embedding similarity. With `NLContextualEmbedding`, the correct code is in that
-shortlist for 44 of 50 held-out excerpts (median rank 3 of 20). A hashing
-baseline gets 43 of 50 (median rank 6). With only 20 codes the shortlist is
-easy; a 100-code codebook is the real test.
+### Sensitive content: Glade's plain-text retry gets an answer for every excerpt
 
-![Figure 3: Code shortlist recall](results/2026-12-07-m4-max/figures/fig3-shortlist-recall.png)
+![Figure 2: Sensitive excerpts the on-device model declined, by topic, with and without Glade's plain-text retry.](results/2026-12-07-m4-max/figures/fig2-safety-declines.png)
 
-**Speed.** Merging 500 codings takes 7 ms, and the review queue after
-redefining a 500-coding code appears in 4 ms. Embedding a 300-code codebook
-takes 3.1 s, and an on-device code suggestion 2.2 s (median; 2.8 s at worst
-against a 5 s target).
+Asked for structured output alone, Apple's on-device model declined **9 of
+30** sensitive excerpts in each of the three runs, mostly on substance use (5
+of 8) and abuse (3 of 7). With Glade's fallback (retry once as plain text,
+then check the reply against the same JSON schema), it declined **0 of 30** in
+every run, with no invalid replies. The fallback came from a bug found in
+early testing: structured-output mode also declined *harmless* review prompts
+whenever the shortlist included a definition that mentioned AI.
 
-![Figure 4: Performance targets](results/2026-12-07-m4-max/figures/fig4-performance.png)
+### Code shortlist: better at the top, about the same at the cutoff
 
-**Audio import.** On a 63-second two-voice recording, every one of 5 runs
-attributes 95.9% of spoken time to the right speaker and recovers 166 of 169
-words. Import runs at about 0.04× real time: under 2.5 minutes for an hour of
-audio. The voices are text-to-speech, not real interview audio.
+![Figure 3: Share of excerpts whose correct code is at or above each rank, Apple's embedding vs. the hashing baseline.](results/2026-12-07-m4-max/figures/fig3-shortlist-recall.png)
 
-![Figure 5: Audio import](results/2026-12-07-m4-max/figures/fig5-audio-import.png)
+| Embedding | Correct code in top 12 | Median rank (of 20) | Ranked #1 |
+| --- | --- | --- | --- |
+| `NLContextualEmbedding` | 44/50 | 3 | 11/50 |
+| Hashing bag-of-words (baseline) | 43/50 | 6 | 5/50 |
+
+Apple's contextual embeddings put the right code first twice as often, and in
+the top 5 for 72% of excerpts against 48% for the baseline. At the 12-code
+cutoff Glade actually uses, the two are nearly tied.
+
+### Speed: well under every target
+
+![Figure 4: Time for each performance target over 20 runs, against its limit (log scale).](results/2026-12-07-m4-max/figures/fig4-performance.png)
+
+| Target | Median | Worst of 20 | Limit |
+| --- | --- | --- | --- |
+| Merge 500 codings, including save | 7 ms | 8 ms | 2 s |
+| Review queue after redefining a 500-coding code | 4 ms | 4 ms | 1 s |
+| Embed a 300-code codebook | 3.1 s | 3.4 s | 60 s |
+| Code suggestion, on-device model | 2.2 s | 2.8 s | 5 s |
+
+### Audio import
+
+![Figure 5: Speaker attribution, words recovered, and import speed across 5 audio-import runs.](results/2026-12-07-m4-max/figures/fig5-audio-import.png)
+
+All 5 runs credited **95.9%** of speech time to the right speaker and
+transcribed **166 of 169 words (98.2%)** correctly. Import ran at about 0.04×
+real time, so an hour of audio takes under 2.5 minutes against a 15-minute
+target. The recording uses two text-to-speech voices, not real interview audio.
+
+### Redefinition review: the suggestions aren't stable
+
+Every model reviewed all 16 codings queued by narrowing "Workarounds":
+
+| Model | Declined | Still fits / No longer fits | Time for 16 items |
+| --- | --- | --- | --- |
+| Keyword-rule fake model (pipeline check only) | 0 | 7 / 9 | 0.02 s |
+| **Apple on-device** (3 runs) | 0 | **7–11 / 5–9** | **21–24 s** (~1.4 s per item) |
+| Gemma 4 12B, local server\* | 0 | 7 / 9 | 277 s |
+| Qwen 3.8 27B, local server\* | 0 | 6 / 10 | 139 s (needed a 300 s timeout) |
+
+\*Run on 2026-11-15, one run each, on an earlier OS build; not part of the
+published results. Rerun with `GLADE_OUTSIDE_URL` and `GLADE_OUTSIDE_MODEL`
+(see [Reproducing the results](docs/REPRODUCING.md)).
+
+No model declined an item, but the verdicts aren't stable: on the same 16
+codings, the on-device model said "still fits" for 11, then 7, then 9. With no
+labeled answers, none of these can be scored, and for a subjective judgment
+there may not be a single right answer. A suggestion is one sample of a
+model's opinion, which is why Glade attaches a reason to each one and leaves
+the decision to the researcher.
+
+### Where Glade did worse, or no better
+
+- **Merging is no better than ATLAS.ti;** both merge codes in one action.
+  Glade's advantage is the review queue after a *redefinition*.
+- **Review suggestions change from run to run** (7 to 11 "still fits" of the
+  same 16), and without labeled answers none can be scored.
+- **The contextual embedding doesn't help at the cutoff Glade uses:** it ties
+  the hashing baseline at 12, and with 20 codes a 12-code shortlist covers 60%
+  of the codebook, which makes this an easy test.
+- **The on-device model alone misses direct identifiers** (14–15 of 20, worse
+  than the rule-based detectors' 19); it only works in combination.
+
+### Limitations
+
+- **Synthetic data.** Every fixture is synthetic, and the audio is two
+  text-to-speech voices; real interviews have crosstalk, accents, and noise,
+  and real identifiers are harder to spot than planted ones.
+- **No ground truth for review suggestions:** the review check shows that
+  each model completes the review, not that its suggestions are right.
+- **Small samples, small codebook:** 29 identifiers, 30 sensitive excerpts, 50
+  held-out codings, 16 review items, and one 63-second recording. The shortlist
+  result needs a rerun on a 100+ code codebook.
+- **Model results are a snapshot:** Apple's on-device model changes with OS
+  updates and isn't deterministic, and the two local models ran once each.
+- **Accepted privacy gaps:** text edited after the first upload isn't
+  re-checked for identifiers, and nothing can be redacted after publishing.
+- **Sharing between two Apple Accounts is untested,** as is anything on an
+  iPad or iPhone device.
 
 ## Requirements
 
@@ -121,8 +231,8 @@ audio. The voices are text-to-speech, not real interview audio.
 ## Build and run
 
 ```sh
-git clone https://github.com/ritesh-kanchi/glade.git
-cd glade
+git clone https://github.com/ritesh-kanchi/Glade.git
+cd Glade
 xcodegen generate
 xcodebuild -project Glade.xcodeproj -scheme Glade -destination 'platform=macOS' \
   CODE_SIGNING_ALLOWED=NO build
@@ -218,3 +328,10 @@ Glade is released under the [MIT License](LICENSE). It uses:
   (Apache 2.0), in `glade-harness` only.
 
 No third-party code is on any path that sends data off the device.
+
+## AI use policy
+
+This project was developed using AI tools for code generation, debugging, and
+refactoring. Additionally, AI assisted the generation of figures and writing in
+this repository's documentation. The author made all core design and product
+decisions and carried out all interactions with the system.
