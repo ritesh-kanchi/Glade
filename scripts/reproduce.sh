@@ -78,8 +78,15 @@ else
   echo "Apple Intelligence unavailable: on-device checks skipped" | tee "$OUT/logs/ondevice-skipped.txt"
 fi
 
+# Audio import writes the recording's word times with complete file protection,
+# which macOS refuses while the screen is locked.
+screen_locked() { ioreg -n Root -d1 -a 2>/dev/null | grep -A1 CGSSessionScreenIsLocked | grep -q '<true/>'; }
+
 if [[ $AUDIO == 1 ]] && ! has speechAssets; then
   echo "speech files missing: audio import skipped (run glade-harness audio-import --install-assets once)" \
+    | tee "$OUT/logs/audio-skipped.txt"
+elif [[ $AUDIO == 1 ]] && screen_locked; then
+  echo "screen locked: audio import skipped (it writes protected files, which need the Mac unlocked)" \
     | tee "$OUT/logs/audio-skipped.txt"
 elif [[ $AUDIO == 1 ]]; then
   for i in $(seq 1 "$AUDIO_RUNS"); do run "audio-import-run$i" audio-import --speakers 2; done

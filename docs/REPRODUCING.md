@@ -45,6 +45,10 @@ numbers it produced.
   Apple once:
   `swift run -c release glade-harness audio-import --install-assets`.
   Skip audio with `--no-audio`.
+- **Keep the Mac unlocked** during the run. Audio import stores recordings
+  with complete file protection, which macOS refuses to write while the
+  screen is locked; the script skips audio import if it finds the screen
+  locked.
 
 **To redraw the figures from committed data:** only Python and matplotlib.
 No Mac is needed:
