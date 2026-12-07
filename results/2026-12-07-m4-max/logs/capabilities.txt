@@ -1,0 +1,5 @@
+environment:
+  Apple Intelligence (on-device model): true
+  NLContextualEmbedding assets:         true
+  speech files (en-US):                 true
+  bundled diarization models:           true

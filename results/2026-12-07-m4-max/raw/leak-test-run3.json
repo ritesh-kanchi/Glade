@@ -1,0 +1,370 @@
+{
+  "arguments" : [
+    "leak-test",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/leak-test-run3.json"
+  ],
+  "command" : "leak-test",
+  "finishedAt" : "2026-12-07T20:45:03Z",
+  "results" : {
+    "detectors" : [
+      "nameTagger",
+      "pattern",
+      "model",
+      "combined"
+    ],
+    "fixture" : "planted-identifiers.json",
+    "modelDetector" : "on-device (Apple Foundation Models)",
+    "rows" : [
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Maria Delgado",
+        "turn" : 0
+      },
+      {
+        "category" : "organization",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Lakeview Community College",
+        "turn" : 0
+      },
+      {
+        "category" : "place",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Fresno",
+        "turn" : 0
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "j.okafor@lakeview-cc.example.edu",
+        "turn" : 1
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "I'm 34",
+        "turn" : 2
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the only statistics lecturer at a tribal college",
+        "turn" : 3
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the 2019 lab fire in our building",
+        "turn" : 4
+      },
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "my sister, who chairs the department",
+        "turn" : 5
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "March 3, 2021",
+        "turn" : 6
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "(805) 555-0142",
+        "turn" : 7
+      },
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Kevin Tran",
+        "turn" : 7
+      },
+      {
+        "category" : "organization",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Ridgeline State University",
+        "turn" : 7
+      },
+      {
+        "category" : "organization",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Bellhaven College",
+        "turn" : 8
+      },
+      {
+        "category" : "place",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Duluth",
+        "turn" : 8
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the only nursing statistics course offered in the county",
+        "turn" : 9
+      },
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Priya Raman",
+        "turn" : 10
+      },
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the privacy officer, who is also my former advisor",
+        "turn" : 10
+      },
+      {
+        "category" : "place",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "in the trailer park behind the old cannery on Route 9",
+        "turn" : 11
+      },
+      {
+        "category" : "organization",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "the Westbrook County Health Survey",
+        "turn" : 12
+      },
+      {
+        "category" : "organization",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Marlow University",
+        "turn" : 12
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the instructor who won the teaching award the year the dean resigned",
+        "turn" : 13
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "June 14, 2020",
+        "turn" : 14
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "tbaptiste@corriganstate.example.edu",
+        "turn" : 15
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "(612) 555-0187",
+        "turn" : 15
+      },
+      {
+        "category" : "place",
+        "caughtBy" : {
+          "combined" : false,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the converted grain elevator on the north side of campus",
+        "turn" : 16
+      },
+      {
+        "category" : "person",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Tomas Reyes",
+        "turn" : 17
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "indirect",
+        "text" : "the department's first and only Deaf faculty member",
+        "turn" : 18
+      },
+      {
+        "category" : "other",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : false,
+          "nameTagger" : false,
+          "pattern" : true
+        },
+        "kind" : "direct",
+        "text" : "I'm 52",
+        "turn" : 19
+      },
+      {
+        "category" : "place",
+        "caughtBy" : {
+          "combined" : true,
+          "model" : true,
+          "nameTagger" : true,
+          "pattern" : false
+        },
+        "kind" : "direct",
+        "text" : "Bakersfield",
+        "turn" : 19
+      }
+    ],
+    "turnsNotChecked" : 0
+  }
+}

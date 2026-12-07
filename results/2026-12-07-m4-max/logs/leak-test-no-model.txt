@@ -1,0 +1,15 @@
+leak-test: 20 turns, 29 planted identifiers (20 direct, 9 indirect)
+  model detector: skipped (--no-model)
+  nameTagger  caught 12/29  missed 17
+  pattern     caught 8/29  missed 21
+  combined    caught 20/29  missed 9
+      missed: "the only statistics lecturer at a tribal college" (indirect, other)
+      missed: "the 2019 lab fire in our building" (indirect, other)
+      missed: "my sister, who chairs the department" (indirect, person)
+      missed: "Ridgeline State University" (direct, organization)
+      missed: "the only nursing statistics course offered in the county" (indirect, other)
+      missed: "the privacy officer, who is also my former advisor" (indirect, person)
+      missed: "in the trailer park behind the old cannery on Route 9" (indirect, place)
+      missed: "the instructor who won the teaching award the year the dean resigned" (indirect, other)
+      missed: "the converted grain elevator on the north side of campus" (indirect, place)
+  combined by kind: direct 19/20, indirect 1/9

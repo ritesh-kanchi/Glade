@@ -1,0 +1,268 @@
+{
+  "arguments" : [
+    "embedding-check",
+    "--hashing",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/embedding-hashing.json"
+  ],
+  "command" : "embedding-check",
+  "finishedAt" : "2026-12-07T20:39:15Z",
+  "results" : {
+    "codeCount" : 20,
+    "embedding" : "hashing-256",
+    "fixture" : "sample-project.json",
+    "rows" : [
+      {
+        "code" : "Assessment design",
+        "codingID" : "0293123E-2D61-5ACB-8DDE-6273065D19F6",
+        "rank" : 8
+      },
+      {
+        "code" : "Visualization",
+        "codingID" : "06CEC1B8-CF5D-5D2B-9BAF-0164D36DA894",
+        "rank" : 19
+      },
+      {
+        "code" : "Data cleaning burden",
+        "codingID" : "0AC5DDAA-6F15-5323-91F5-BEB7DF4256D3",
+        "rank" : 1
+      },
+      {
+        "code" : "Assessment design",
+        "codingID" : "0D4BDC38-A234-5B74-AD66-4ADD77E12183",
+        "rank" : 5
+      },
+      {
+        "code" : "Workarounds",
+        "codingID" : "11AA9D13-4613-551E-8385-0655A6340611",
+        "rank" : 9
+      },
+      {
+        "code" : "Reproducibility",
+        "codingID" : "13D620A4-EC02-5432-8C3F-15D0CBDADC15",
+        "rank" : 6
+      },
+      {
+        "code" : "Time pressure",
+        "codingID" : "1540FB56-E4EB-54CD-A697-5FEC977289C1",
+        "rank" : 2
+      },
+      {
+        "code" : "Visualization",
+        "codingID" : "1A04B17F-A6F9-5D9C-995F-FDFD445B70D2",
+        "rank" : 20
+      },
+      {
+        "code" : "Ethics of data",
+        "codingID" : "1A872A97-7D9E-5B54-940D-A05C9F6E5E37",
+        "rank" : 5
+      },
+      {
+        "code" : "Curriculum gaps",
+        "codingID" : "1ECF6BFB-5114-5A43-A3EE-48C31A83616A",
+        "rank" : 20
+      },
+      {
+        "code" : "Student anxiety",
+        "codingID" : "225AABB7-1264-58C9-95D4-E6D82C016399",
+        "rank" : 2
+      },
+      {
+        "code" : "Workarounds",
+        "codingID" : "253422E4-47B9-5A5D-81FB-6E5CEFBE836C",
+        "rank" : 7
+      },
+      {
+        "code" : "Ethics of data",
+        "codingID" : "2AB50240-B0F5-51DF-ACBB-61321E5A3FB5",
+        "rank" : 5
+      },
+      {
+        "code" : "Assessment design",
+        "codingID" : "2DF51B3B-B29E-5AB3-8174-FE6E7311ACFE",
+        "rank" : 9
+      },
+      {
+        "code" : "Tool choice",
+        "codingID" : "3561B297-0F71-54BB-B3AF-B35B176CC5AE",
+        "rank" : 12
+      },
+      {
+        "code" : "Ethics of data",
+        "codingID" : "35B1FA94-3A9D-5493-9507-0A217954A974",
+        "rank" : 2
+      },
+      {
+        "code" : "Policy friction",
+        "codingID" : "37706E90-4FB5-56C9-A1EE-F3047503EBB6",
+        "rank" : 4
+      },
+      {
+        "code" : "AI trust",
+        "codingID" : "3DB3A61E-35A1-5577-8449-89FFD8F7D052",
+        "rank" : 2
+      },
+      {
+        "code" : "Institutional support",
+        "codingID" : "3EDC4871-DCEA-5FE1-8673-E1473B1A7616",
+        "rank" : 2
+      },
+      {
+        "code" : "Ethics of data",
+        "codingID" : "4153F88E-2866-5886-A12C-AC5EEA44F1BD",
+        "rank" : 13
+      },
+      {
+        "code" : "Visualization",
+        "codingID" : "45B55ED5-1B5B-5739-B066-DBFEC6D5F3A2",
+        "rank" : 17
+      },
+      {
+        "code" : "AI trust",
+        "codingID" : "46D940B4-E800-54C1-8E97-A61134A55AF5",
+        "rank" : 3
+      },
+      {
+        "code" : "AI trust",
+        "codingID" : "4A061428-D370-5488-9BDD-A0847951FDAA",
+        "rank" : 4
+      },
+      {
+        "code" : "Feedback loops",
+        "codingID" : "4B18EA14-23D0-5D60-B835-69FECF725530",
+        "rank" : 9
+      },
+      {
+        "code" : "Real-world relevance",
+        "codingID" : "4F4A1AAF-4295-53AD-80D6-5779854EFC80",
+        "rank" : 11
+      },
+      {
+        "code" : "Policy friction",
+        "codingID" : "514523ED-DA15-5C87-9AD6-23211AC0EE8B",
+        "rank" : 13
+      },
+      {
+        "code" : "Institutional support",
+        "codingID" : "5688BD73-5DA3-571C-A10E-09E1EB726D2A",
+        "rank" : 7
+      },
+      {
+        "code" : "Curriculum gaps",
+        "codingID" : "5E67AD98-D21B-5FBA-9C7E-54CBB3EEE16C",
+        "rank" : 9
+      },
+      {
+        "code" : "Institutional support",
+        "codingID" : "6089D4E0-D0AE-55C4-B98E-BC650628789E",
+        "rank" : 2
+      },
+      {
+        "code" : "Workarounds",
+        "codingID" : "65950080-0BFB-57E8-91FF-3CF19547E2E8",
+        "rank" : 6
+      },
+      {
+        "code" : "Real-world relevance",
+        "codingID" : "6D826E89-5549-534A-AEA8-697F2DF1D047",
+        "rank" : 1
+      },
+      {
+        "code" : "Data cleaning burden",
+        "codingID" : "6E38A226-D24D-5CF5-90C9-D006CE24470F",
+        "rank" : 1
+      },
+      {
+        "code" : "Prior preparation",
+        "codingID" : "711CD0FD-A68D-5A73-9558-7B7C1B8188BC",
+        "rank" : 5
+      },
+      {
+        "code" : "Feedback loops",
+        "codingID" : "72A5CAAB-4289-506A-84E7-FF76E9532E25",
+        "rank" : 14
+      },
+      {
+        "code" : "Workarounds",
+        "codingID" : "77A2A1CB-F41D-56FE-8C83-BB664E2F992C",
+        "rank" : 1
+      },
+      {
+        "code" : "Prior preparation",
+        "codingID" : "79F584DF-76B8-5A6E-84D2-0323F0FC5716",
+        "rank" : 3
+      },
+      {
+        "code" : "AI trust",
+        "codingID" : "7D60FD53-2DEB-573C-B27D-177671EC10EC",
+        "rank" : 7
+      },
+      {
+        "code" : "Student anxiety",
+        "codingID" : "8055D5D8-4ACF-57F7-A97C-B37A06ACE936",
+        "rank" : 6
+      },
+      {
+        "code" : "Trust in AI",
+        "codingID" : "82DF0E28-45B6-5D36-B240-340BBE1CD390",
+        "rank" : 12
+      },
+      {
+        "code" : "Feedback loops",
+        "codingID" : "85DB00ED-5BA9-5D3A-894D-359F4BF2E87C",
+        "rank" : 10
+      },
+      {
+        "code" : "Student anxiety",
+        "codingID" : "871D1412-8E03-5DAB-9F1F-1C2EEEC6C468",
+        "rank" : 9
+      },
+      {
+        "code" : "AI trust",
+        "codingID" : "92B85B0E-1190-5D17-BAAE-E1BA00EC5FAE",
+        "rank" : 2
+      },
+      {
+        "code" : "Tool choice",
+        "codingID" : "966DBA35-5D4A-52E2-B12B-5A5EE9DED5AA",
+        "rank" : 1
+      },
+      {
+        "code" : "Time pressure",
+        "codingID" : "98D26F04-0D42-5219-9F59-135327821A31",
+        "rank" : 2
+      },
+      {
+        "code" : "Trust in AI",
+        "codingID" : "9CF1A7E6-A75F-5534-B550-34E60E23904F",
+        "rank" : 3
+      },
+      {
+        "code" : "Assessment design",
+        "codingID" : "A16A2F92-E73C-59B5-85DF-5311EF243D05",
+        "rank" : 2
+      },
+      {
+        "code" : "Workarounds",
+        "codingID" : "A71BBC4A-E033-59A8-BE0A-38A73D961A07",
+        "rank" : 3
+      },
+      {
+        "code" : "Reproducibility",
+        "codingID" : "A90A3757-CAE0-500A-A58C-E194D69583A4",
+        "rank" : 6
+      },
+      {
+        "code" : "Tool choice",
+        "codingID" : "AF31160A-0637-56E4-A9C3-F4EFE1569D59",
+        "rank" : 10
+      },
+      {
+        "code" : "Trust in AI",
+        "codingID" : "B02243CF-7220-5A78-8B5A-E96096946D16",
+        "rank" : 9
+      }
+    ],
+    "shortlistSize" : 12
+  }
+}

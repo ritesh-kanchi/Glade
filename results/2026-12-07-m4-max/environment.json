@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-12-07T20:38:46+00:00",
+  "hardware": {
+    "model": "Mac16,5",
+    "chip": "Apple M4 Max",
+    "cpuCores": 16,
+    "performanceCores": 12,
+    "efficiencyCores": 4,
+    "memoryGB": 64,
+    "powerSource": "AC",
+    "lowPowerMode": false
+  },
+  "software": {
+    "os": "macOS 27.3 (26C5056a)",
+    "xcode": "Xcode 27.3 Build version 27C5035i",
+    "swift": "Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)",
+    "python": "3.13.7",
+    "matplotlib": "3.11.2"
+  },
+  "source": {
+    "commit": "fd41caa98422d4c151634eb5e42d0512cf82c042",
+    "dirty": false
+  }
+}

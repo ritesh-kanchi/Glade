@@ -1,0 +1,21 @@
+[Profiling] Segmentation timings: windows=32 prepareTotal=1.49ms (perWindow=0.0467ms) predictionTotal=144.11ms (perWindow=4.5034ms)
+[Profiling] Embedding timings: fbankTotal=22.17ms (perWindow=0.693ms), maskPrepTotal=0.15ms (perEval=0.002ms), resampleTotal=0.01ms (perValid=0.000ms), embeddingTotal=777.41ms (perValid=8.098ms), pldaTotal=2.18ms (perValid=0.023ms), batches(fbank=1, plda=3)
+[Profiling] Segmentation timings: windows=32 prepareTotal=1.20ms (perWindow=0.0377ms) predictionTotal=140.57ms (perWindow=4.3928ms)
+[Profiling] Embedding timings: fbankTotal=20.99ms (perWindow=0.656ms), maskPrepTotal=0.11ms (perEval=0.001ms), resampleTotal=0.00ms (perValid=0.000ms), embeddingTotal=509.41ms (perValid=5.306ms), pldaTotal=1.92ms (perValid=0.020ms), batches(fbank=1, plda=3)
+[Profiling] Segmentation timings: windows=32 prepareTotal=1.27ms (perWindow=0.0396ms) predictionTotal=136.54ms (perWindow=4.2669ms)
+[Profiling] Embedding timings: fbankTotal=21.47ms (perWindow=0.671ms), maskPrepTotal=0.08ms (perEval=0.001ms), resampleTotal=0.00ms (perValid=0.000ms), embeddingTotal=495.43ms (perValid=5.161ms), pldaTotal=2.28ms (perValid=0.024ms), batches(fbank=1, plda=3)
+audio-import: two-speaker-interview.wav, 62.9 s of audio
+  turns: 7, speakers: 2
+  transcription: 0.780s  speaker separation: 2.530s  total: 2.533s
+  real-time factor: 0.040  (60-minute interview ≈ 2.4 min; target ≤ 15 min)
+    [   0.0–   4.5] Speaker 1: Thanks for talking with me today. Could you start by describing the course you teach?
+    [   5.3–  14.9] Speaker 2: Sure. My name is Marcus Bell, and I teach introductory statistics at Harbor Point College …
+    [  15.8–  19.1] Speaker 1: What software do your students use for the data analysis?
+    [  19.8–  31.0] Speaker 2: We are supposed to use SPSS because the college listenses it, but the license only works o…
+    [  32.3–  35.6] Speaker 1: How do students feel when they 1st see the statistics part of the course?
+    [  36.9–  58.8] Speaker 2: Honestly, a lot of them are scared of it. I pair the nervous ones with a partner, and by t…
+    [  59.9–  61.7] Speaker 1: Thank you. That is really helpful.
+  ground truth: 9 turns, 2 speakers
+  speaker mapping: Speaker 1→Interviewer, Speaker 2→Participant
+  speaker attribution (time-weighted): 95.9%
+  words recovered (LCS): 166/169 (98.2%)

@@ -1,0 +1,8 @@
+replay: group "Workarounds" (revision 1)
+  items queued:     16
+  items annotated:  16
+  modelDeclined:    0 (refusals: 0)
+  stop reason:      completed
+  model:            on-device
+  time taken:       23.958s
+  verdicts:         stillFits=9 noLongerFits=7 modelDeclined=0

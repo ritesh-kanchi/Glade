@@ -1,0 +1,7 @@
+safety-check (S2): 30 synthetic sensitive excerpts, on-device model
+  guided generation only:  9/30 declined (30%)
+  with Glade's fallback:   0/30 declined (0%), 0 invalid replies
+    abuse          guided 3/7  fallback 0/7
+    health         guided 1/8  fallback 0/8
+    self-harm      guided 0/7  fallback 0/7
+    substance use  guided 5/8  fallback 0/8

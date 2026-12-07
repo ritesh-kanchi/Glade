@@ -1,0 +1,8 @@
+leak-test: 20 turns, 29 planted identifiers (20 direct, 9 indirect)
+  model detector: 0 turn(s) not checked (refusal or error)
+  nameTagger  caught 12/29  missed 17
+  pattern     caught 8/29  missed 21
+  model       caught 22/29  missed 7
+  combined    caught 28/29  missed 1
+      missed: "the converted grain elevator on the north side of campus" (indirect, place)
+  combined by kind: direct 20/20, indirect 8/9

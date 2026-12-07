@@ -1,0 +1,25 @@
+{
+  "arguments" : [
+    "replay",
+    "--model",
+    "mock",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/replay-mock.json"
+  ],
+  "command" : "replay",
+  "finishedAt" : "2026-12-07T20:39:15Z",
+  "results" : {
+    "annotated" : 16,
+    "code" : "Workarounds",
+    "declined" : 0,
+    "fixture" : "sample-project.json",
+    "model" : "mock",
+    "modelDeclined" : 0,
+    "noLongerFits" : 9,
+    "queued" : 16,
+    "refusals" : 0,
+    "seconds" : 0.016116976737976074,
+    "stillFits" : 7,
+    "stopReason" : "completed"
+  }
+}

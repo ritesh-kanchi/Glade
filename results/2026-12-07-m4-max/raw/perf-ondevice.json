@@ -1,0 +1,579 @@
+{
+  "arguments" : [
+    "perf",
+    "--repeat",
+    "20",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/perf-ondevice.json"
+  ],
+  "command" : "perf",
+  "finishedAt" : "2026-12-07T20:42:06Z",
+  "results" : {
+    "embedding" : "5C45D94E-BAB4-4927-94B6-8B5745C46289#1",
+    "fixture" : "sample-project.json",
+    "model" : "on-device (Apple Foundation Models)",
+    "repeats" : 20,
+    "samples" : [
+      {
+        "iteration" : 0,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006677031517028809,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 0,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004107952117919922,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 0,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.1795700788497925,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 0,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.827836036682129,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 1,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006940007209777832,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 1,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004087924957275391,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 1,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.1185590028762817,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 1,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.159026026725769,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 2,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.0065419673919677734,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 2,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004096031188964844,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 2,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.0857709646224976,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 2,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.3546169996261597,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 3,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.0065670013427734375,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 3,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.0040400028228759766,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 3,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.220682978630066,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 3,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.109565019607544,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 4,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006735086441040039,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 4,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004220008850097656,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 4,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.321784019470215,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 4,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.4411020278930664,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 5,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.007071971893310547,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 5,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004435062408447266,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 5,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.195446014404297,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 5,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.2817360162734985,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 6,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006924986839294434,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 6,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004307985305786133,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 6,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.313072085380554,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 6,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 1.8897079229354858,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 7,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006520986557006836,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 7,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004014015197753906,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 7,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.0783990621566772,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 7,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.10351300239563,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 8,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006855964660644531,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 8,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.0040628910064697266,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 8,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.3007469177246094,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 8,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.572574019432068,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 9,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.0076760053634643555,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 9,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004294991493225098,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 9,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.082782030105591,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 9,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 1.97073495388031,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 10,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006555080413818359,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 10,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004191994667053223,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 10,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.055745005607605,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 10,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.196873903274536,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 11,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006548047065734863,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 11,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004084110260009766,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 11,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.048872947692871,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 11,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.132085084915161,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 12,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006765007972717285,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 12,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004089951515197754,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 12,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.0420889854431152,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 12,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.268895983695984,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 13,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006621003150939941,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 13,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004026055335998535,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 13,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.041153073310852,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 13,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.305695056915283,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 14,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006804108619689941,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 14,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004093050956726074,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 14,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.078663945198059,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 14,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.4792320728302,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 15,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.007019996643066406,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 15,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004441976547241211,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 15,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.1858370304107666,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 15,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.0782270431518555,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 16,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006574034690856934,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 16,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004100918769836426,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 16,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.102084994316101,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 16,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.2059069871902466,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 17,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006481051445007324,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 17,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004109978675842285,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 17,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.1959919929504395,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 17,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.3622019290924072,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 18,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006782054901123047,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 18,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.004128932952880859,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 18,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.071023941040039,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 18,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 2.1955219507217407,
+        "target" : "suggestions"
+      },
+      {
+        "iteration" : 19,
+        "label" : "merge 500 codings",
+        "limitSeconds" : 2,
+        "seconds" : 0.006665945053100586,
+        "target" : "merge"
+      },
+      {
+        "iteration" : 19,
+        "label" : "queue after redefining 500",
+        "limitSeconds" : 1,
+        "seconds" : 0.003995060920715332,
+        "target" : "queue"
+      },
+      {
+        "iteration" : 19,
+        "label" : "code vectors (300 codes)",
+        "limitSeconds" : 60,
+        "seconds" : 3.3625019788742065,
+        "target" : "vectors"
+      },
+      {
+        "iteration" : 19,
+        "label" : "suggestions (3 returned)",
+        "limitSeconds" : 5,
+        "seconds" : 1.994439959526062,
+        "target" : "suggestions"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "arguments" : [
+    "replay",
+    "--model",
+    "ondevice",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/replay-ondevice-run1.json"
+  ],
+  "command" : "replay",
+  "finishedAt" : "2026-12-07T20:43:28Z",
+  "results" : {
+    "annotated" : 16,
+    "code" : "Workarounds",
+    "declined" : 0,
+    "fixture" : "sample-project.json",
+    "model" : "on-device",
+    "modelDeclined" : 0,
+    "noLongerFits" : 5,
+    "queued" : 16,
+    "refusals" : 0,
+    "seconds" : 21.42819905281067,
+    "stillFits" : 11,
+    "stopReason" : "completed"
+  }
+}

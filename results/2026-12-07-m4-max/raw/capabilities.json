@@ -1,0 +1,16 @@
+{
+  "arguments" : [
+    "environment",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/capabilities.json"
+  ],
+  "command" : "environment",
+  "finishedAt" : "2026-12-07T20:39:11Z",
+  "results" : {
+    "appleIntelligence" : true,
+    "contextualEmbeddings" : true,
+    "diarizationModels" : true,
+    "speechAssets" : true,
+    "speechLocale" : "en-US"
+  }
+}

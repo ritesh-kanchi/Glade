@@ -1,0 +1,30 @@
+{
+  "arguments" : [
+    "audio-import",
+    "--speakers",
+    "2",
+    "--json",
+    "results\/2026-12-07-m4-max\/raw\/audio-import-run5.json"
+  ],
+  "command" : "audio-import",
+  "finishedAt" : "2026-12-07T20:54:57Z",
+  "results" : {
+    "audioSeconds" : 62.8875625,
+    "diarizationSeconds" : 2.5548830032348633,
+    "file" : "two-speaker-interview.wav",
+    "locale" : "en-US",
+    "realTimeFactor" : 0.04066793077115137,
+    "requestedSpeakers" : 2,
+    "score" : {
+      "groundTruthSpeakers" : 2,
+      "groundTruthTurns" : 9,
+      "speakerAttribution" : 0.9588709379274649,
+      "wordsInReference" : 169,
+      "wordsRecovered" : 166
+    },
+    "speakersFound" : 2,
+    "totalSeconds" : 2.557507038116455,
+    "transcriptionSeconds" : 0.6723260879516602,
+    "turns" : 7
+  }
+}

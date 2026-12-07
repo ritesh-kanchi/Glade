@@ -1,0 +1,5 @@
+perf, 20 run(s), embedding 5C45D94E-BAB4-4927-94B6-8B5745C46289#1:
+  merge 500 codings                  median 0.007s  max 0.008s (limit 2s)  PASS
+  queue after redefining 500         median 0.004s  max 0.004s (limit 1s)  PASS
+  code vectors (300 codes)           median 3.119s  max 3.363s (limit 60s)  PASS
+  suggestions (3 returned)           median 2.206s  max 2.828s (limit 5s)  PASS

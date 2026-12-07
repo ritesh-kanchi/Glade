@@ -1,0 +1,4 @@
+embedding-check (S3): hashing-256
+  correct code in 12-code shortlist: 43/50  (pass at >= 40)
+  median rank of correct code: 6 of 20 codes
+  time: 0.063s

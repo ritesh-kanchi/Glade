@@ -68,19 +68,19 @@ Max (64 GB, macOS 27.3, Xcode 27.3). Every workload is synthetic and committed.
 Model-backed checks ran 3 times, audio import 5 times, and each timing 20
 times; the figures show every run. The raw measurements, logs, vector PDFs, and
 full tables are in
-[`results/2026-12-07-m4-max/`](results/2026-12-07-m4-max/summary.md). To rerun
-them, see **[Reproducing the results](docs/REPRODUCING.md)**.
+[`results/2026-12-07-m4-max/`](results/2026-12-07-m4-max/summary.md) (see its
+[notes](results/2026-12-07-m4-max/NOTES.md)). To rerun them, see **[Reproducing the results](docs/REPRODUCING.md)**.
 
 **Anonymizer.** The name tagger and patterns together catch 20 of 29 planted
 identifiers but only 1 of the 9 indirect ones: unique roles, relationships, and places
-that identify someone without naming them. Adding the on-device model raises this to 28–29 of 29 across
-3 runs, including every direct identifier. The one miss, in 2 of 3 runs, is
+that identify someone without naming them. Adding the on-device model raises this to 28 of 29 in each of
+3 runs, including every direct identifier. The one miss, in every run, is
 "the converted grain elevator on the north side of campus".
 
 ![Figure 1: Anonymizer recall by detector](results/2026-12-07-m4-max/figures/fig1-anonymizer-recall.png)
 
 **Sensitive content.** With guided generation alone, the on-device model
-declines 9–10 of 30 synthetic sensitive excerpts, mostly about substance use and
+declines 9 of 30 synthetic sensitive excerpts, mostly about substance use and
 abuse. Glade retries a declined request once as text generation, validated
 against the same schema, and gets an answer for all 30, in all 3 runs, with no
 invalid replies.
@@ -97,14 +97,14 @@ easy; a 100-code codebook is the real test.
 
 **Speed.** Merging 500 codings takes 7 ms, and the review queue after
 redefining a 500-coding code appears in 4 ms. Embedding a 300-code codebook
-takes 3.3 s, and an on-device code suggestion 2.2 s (median; 2.7 s at worst
+takes 3.1 s, and an on-device code suggestion 2.2 s (median; 2.8 s at worst
 against a 5 s target).
 
 ![Figure 4: Performance targets](results/2026-12-07-m4-max/figures/fig4-performance.png)
 
 **Audio import.** On a 63-second two-voice recording, every one of 5 runs
 attributes 95.9% of spoken time to the right speaker and recovers 166 of 169
-words. Import runs at 0.04–0.06× real time: 2.5–3.5 minutes for an hour of
+words. Import runs at about 0.04× real time: under 2.5 minutes for an hour of
 audio. The voices are text-to-speech, not real interview audio.
 
 ![Figure 5: Audio import](results/2026-12-07-m4-max/figures/fig5-audio-import.png)

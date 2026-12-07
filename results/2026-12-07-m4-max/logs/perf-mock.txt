@@ -1,0 +1,5 @@
+perf (mock), 20 run(s), embedding hashing-256:
+  merge 500 codings                  median 0.006s  max 0.007s (limit 2s)  PASS
+  queue after redefining 500         median 0.004s  max 0.004s (limit 1s)  PASS
+  code vectors (300 codes)           median 0.003s  max 0.004s (limit 60s)  PASS
+  suggestions (2 returned)           median 0.002s  max 0.004s (limit 5s)  PASS
