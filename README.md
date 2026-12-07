@@ -332,6 +332,7 @@ No third-party code is on any path that sends data off the device.
 ## AI use policy
 
 This project was developed using AI tools for code generation, debugging, and
-refactoring. Additionally, AI assisted the generation of figures and writing in
-this repository's documentation. The author made all core design and product
-decisions and carried out all interactions with the system.
+refactoring. Additionally, AI assisted the generation of figures and writing
+present in this README and the accompanying blog post. The author made all
+core design and product decisions and carried out all interactions with the
+system. The poster was not generated with AI.
