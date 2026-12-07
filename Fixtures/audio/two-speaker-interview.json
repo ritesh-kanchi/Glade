@@ -1,0 +1,62 @@
+{
+ "voices": {
+  "Interviewer": "Samantha (English (US))",
+  "Participant": "Daniel (English (UK))"
+ },
+ "turns": [
+  {
+   "speaker": "Interviewer",
+   "text": "Thanks for talking with me today. Could you start by describing the course you teach?",
+   "start": 0.0,
+   "end": 4.704
+  },
+  {
+   "speaker": "Participant",
+   "text": "Sure. My name is Marcus Bell, and I teach introductory statistics at Harbor Point College in Tacoma. Most of my students are first year nursing majors.",
+   "start": 5.304,
+   "end": 15.219
+  },
+  {
+   "speaker": "Interviewer",
+   "text": "What software do your students use for the data analysis?",
+   "start": 15.819,
+   "end": 19.247
+  },
+  {
+   "speaker": "Participant",
+   "text": "We are supposed to use SPSS because the college licenses it, but the license only works on the lab computers. So I started exporting everything to spreadsheets so students could work from home.",
+   "start": 19.847,
+   "end": 31.749
+  },
+  {
+   "speaker": "Interviewer",
+   "text": "How do students feel when they first see the statistics part of the course?",
+   "start": 32.349,
+   "end": 36.398
+  },
+  {
+   "speaker": "Participant",
+   "text": "Honestly, a lot of them are scared of it. I pair the nervous ones with a partner, and by the midterm most of that fear turns into curiosity.",
+   "start": 36.998,
+   "end": 45.361
+  },
+  {
+   "speaker": "Interviewer",
+   "text": "And where do AI tools come into this?",
+   "start": 45.961,
+   "end": 48.186
+  },
+  {
+   "speaker": "Participant",
+   "text": "Some students paste regression output into a chatbot. Sometimes the explanation is good, and sometimes it is confidently wrong, so I ask them to check it against the textbook.",
+   "start": 48.786,
+   "end": 59.445
+  },
+  {
+   "speaker": "Interviewer",
+   "text": "Thank you, that is really helpful.",
+   "start": 60.045,
+   "end": 62.288
+  }
+ ]
+}

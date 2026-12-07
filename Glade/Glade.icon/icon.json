@@ -1,0 +1,168 @@
+{
+  "features" : [
+    "refractivity"
+  ],
+  "fill" : "automatic",
+  "groups" : [
+    {
+      "blur-material" : 0.2,
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "appearance" : "dark",
+              "value" : "automatic"
+            }
+          ],
+          "image-name" : "3.png",
+          "name" : "3",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              5,
+              190
+            ]
+          }
+        },
+        {
+          "image-name" : "2.png",
+          "name" : "2",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -152,
+              174.5
+            ]
+          }
+        }
+      ],
+      "refractivity" : {
+        "depth" : 0.76609375,
+        "enabled" : true,
+        "strength" : -0.866171875
+      },
+      "shadow" : {
+        "kind" : "layer-color",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 1
+      }
+    },
+    {
+      "blur-material" : 0.2,
+      "layers" : [
+        {
+          "image-name" : "Intersect.png",
+          "name" : "Intersect",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -45.5,
+              97
+            ]
+          }
+        }
+      ],
+      "refractivity" : {
+        "depth" : 0.48480468750000005,
+        "enabled" : true,
+        "strength" : -1
+      },
+      "shadow" : {
+        "kind" : "layer-color",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 1
+      }
+    },
+    {
+      "blur-material" : 0.5,
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "display-p3:0.36070,0.69181,0.34067,1.00000"
+          },
+          "image-name" : "Image.png",
+          "name" : "Image",
+          "position" : {
+            "scale" : 0.47,
+            "translation-in-points" : [
+              216,
+              64
+            ]
+          }
+        }
+      ],
+      "refractivity" : {
+        "depth" : 0.9273046875,
+        "enabled" : true,
+        "strength" : -0.950390625
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.53700,0.88989,0.96783,1.00000",
+                  "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "display-p3:0.25547,0.66919,0.96783,1.00000",
+                  "display-p3:0.35827,0.54154,1.00000,1.00000"
+                ]
+              }
+            }
+          ],
+          "image-name" : "Ellipse 1.png",
+          "name" : "Ellipse 1",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              -3
+            ]
+          }
+        }
+      ],
+      "refractivity" : {
+        "depth" : 0,
+        "enabled" : true,
+        "strength" : 0.000703125
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 1
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

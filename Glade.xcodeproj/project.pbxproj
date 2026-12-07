@@ -1,0 +1,1121 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0360EABAAD24E01A1A156323 /* sample-interview.txt in Resources */ = {isa = PBXBuildFile; fileRef = DBAEFEC470FC3E6823D37D4A /* sample-interview.txt */; };
+		061C776F1121C042966F29D4 /* FoldLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F219176ACEFAAB8B7BDB0C7 /* FoldLayout.swift */; };
+		06FE5766F1D74A81D09CAE1B /* GladeiPadScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3678FC742CD87D8518958154 /* GladeiPadScene.swift */; };
+		08F6889658BBB1505F824A68 /* SettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A772B274345F564BBE5B3328 /* SettingsViews.swift */; };
+		08FC2D04C58D3C1E28D3A646 /* ImportFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 683E6C604647FF37B7C7A068 /* ImportFlowView.swift */; };
+		0DFC96FB1C956322401572DC /* ShareProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3063C5845AA329F66722A50F /* ShareProject.swift */; };
+		0FE808A4D7B9DBF6389E2CBA /* DebugDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565830A4587F6F16EB3973DB /* DebugDemo.swift */; };
+		10A36A823C8DAF87A366AF60 /* GladeModels in Frameworks */ = {isa = PBXBuildFile; productRef = 636340D8B85F70E09D0B9486 /* GladeModels */; };
+		11968B102A8E6789328F13F7 /* ProjectCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7169960956F3C9CF92DC5978 /* ProjectCards.swift */; };
+		1592D97A689573C7CCB546CB /* PlaybackBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA5767F9F0B825206C7FA60 /* PlaybackBar.swift */; };
+		1D357149BE3F4AA9D863B625 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF405BD6970731A6BB64512D /* AppModel.swift */; };
+		1D5E433E2CCDB3709EB18207 /* GladeModels in Frameworks */ = {isa = PBXBuildFile; productRef = AF5238E7D4F63FB53D0D6332 /* GladeModels */; };
+		21567B1B068A00A194427C0F /* AppModel+Sharing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A91D6005242DF5B736836D /* AppModel+Sharing.swift */; };
+		234A019F04AF8ECB42E510AA /* DeviceNoun.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37826FDE14F866EF810723E5 /* DeviceNoun.swift */; };
+		23616B6AD38713C77E8A8FAA /* ImportViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2285305512CF5B6DB194ABC4 /* ImportViews.swift */; };
+		240C0283FF3CC9C4A54AD393 /* GladeShared in Frameworks */ = {isa = PBXBuildFile; productRef = 62C042F24C2FF39323BAE201 /* GladeShared */; };
+		24D5B5C43DA4D4ACC72865BC /* GladeShared in Frameworks */ = {isa = PBXBuildFile; productRef = 1299C2136612CB781AA49B46 /* GladeShared */; };
+		262379A327C38AA61015C794 /* GladeTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 7B2A0B43EF9842C75E3A25B3 /* GladeTestSupport */; };
+		30B4EF8C75B807FB3BC4A0A4 /* ImportViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2285305512CF5B6DB194ABC4 /* ImportViews.swift */; };
+		30EA49BE3FA125E85B618D83 /* TeamPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E25DE1F961C62FB83A6493 /* TeamPanels.swift */; };
+		3A0400550DA70E00BB6B1495 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51E5F0910E69A000664015FC /* Assets.xcassets */; };
+		3E51E5A3A1993DFF9855F8EB /* SettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A772B274345F564BBE5B3328 /* SettingsViews.swift */; };
+		42A78FDB676D6BEC393AF51A /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8AC4C033463CA4E2E429DE /* AppModel.swift */; };
+		433AC23DF72C40FBA65C8ACF /* GladeEmbeddings in Frameworks */ = {isa = PBXBuildFile; productRef = E037D40118A5313C27FD2FA5 /* GladeEmbeddings */; };
+		4437B54752C5103C5E1811FB /* sample-recording.wav in Resources */ = {isa = PBXBuildFile; fileRef = A3B2B5463E9AAAD19153B216 /* sample-recording.wav */; };
+		4450F810990DA2081B8CE576 /* GladeCollab in Frameworks */ = {isa = PBXBuildFile; productRef = 06E302FDA2071E6015011C61 /* GladeCollab */; };
+		487B8BE4ABAB0703EAFC1566 /* PlaybackBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA5767F9F0B825206C7FA60 /* PlaybackBar.swift */; };
+		49B64D9EC36F80EFA52AB7AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9F424AF30EA5BBC03DAF8313 /* Assets.xcassets */; };
+		49F5AEBDC1FF7A3E24D604D2 /* PlaybackBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F42EFB38157312EF39F60C7 /* PlaybackBar.swift */; };
+		4EE04DB7EE3A5DAA435DAF0C /* TurnPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11DAED2D2EB9AF799182965 /* TurnPlayer.swift */; };
+		4FFA9B77B01B28BBCE633183 /* GladeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2555F19F622CCB6802DABDDC /* GladeApp.swift */; };
+		50ABF452EFBB094662D9868E /* QuickCodePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB7DB1E4803798E81CD48991 /* QuickCodePopover.swift */; };
+		5114BBE1D10AB0423302B180 /* AppModel+Sharing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A91D6005242DF5B736836D /* AppModel+Sharing.swift */; };
+		515587AF0D9DF6480178CF9F /* GladeEmbeddings in Frameworks */ = {isa = PBXBuildFile; productRef = 7EC54181C64B57807EB2340A /* GladeEmbeddings */; };
+		538F9F0A4CB3E33E04F25456 /* CleanupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B7C135345BB418D023D123 /* CleanupViews.swift */; };
+		5AB831152BB3881BB5D47211 /* GladeCollab in Frameworks */ = {isa = PBXBuildFile; productRef = 4DF020C35D17DD6CE46C3C8D /* GladeCollab */; };
+		5B49B3B3F3951785B635AFB9 /* AppModel+Sharing.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF493775B755A6D1DD259BDE /* AppModel+Sharing.swift */; };
+		607B3D1F2E25744389E5C25D /* GladeCodebook in Frameworks */ = {isa = PBXBuildFile; productRef = 8E9B9FC6756CC72A2F0A68E9 /* GladeCodebook */; };
+		620F47B990BFD1ACEED81096 /* DeviceNoun.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37826FDE14F866EF810723E5 /* DeviceNoun.swift */; };
+		6350956B3F529411153E164E /* GladeCodebook in Frameworks */ = {isa = PBXBuildFile; productRef = E2093A375582B1643D9EDF0D /* GladeCodebook */; };
+		63EF4A0241DCFBFC0FB498A6 /* FoldLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F219176ACEFAAB8B7BDB0C7 /* FoldLayout.swift */; };
+		649F5FDC741D735BE993697E /* sample-project.json in Resources */ = {isa = PBXBuildFile; fileRef = F2326355B764F2BDBC2BFB7E /* sample-project.json */; };
+		6E873647FAA62B9F9D66622C /* DebugDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565830A4587F6F16EB3973DB /* DebugDemo.swift */; };
+		6EE4AA73B6D5618FA69F9A46 /* CompactWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869A2F9EA21CE9B199D81D18 /* CompactWorkspaceView.swift */; };
+		6F417456F7B5116687F9179E /* GladeCollab in Frameworks */ = {isa = PBXBuildFile; productRef = 48C7C144620A61C1641FECB4 /* GladeCollab */; };
+		6F4874070880FB38601741D3 /* WorkspaceModel+Undo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 763E57455C2CA5A1965E39F8 /* WorkspaceModel+Undo.swift */; };
+		72B1DD22E7D7FD2006C7C23F /* CodebookViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDF7E08B9A00453FFB895000 /* CodebookViews.swift */; };
+		730D60DFFB5A574DBD57B04A /* QuickCodePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 916A64C3D998B3D01EC8D334 /* QuickCodePopover.swift */; };
+		733F48E0163F5A785C1F46AA /* sample-project.json in Resources */ = {isa = PBXBuildFile; fileRef = F2326355B764F2BDBC2BFB7E /* sample-project.json */; };
+		7771C30D5D3C359A9DDB4B2C /* SelectionInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD2436FBD481E1872474D7D /* SelectionInspector.swift */; };
+		783999414EFAA75BC49293E6 /* GladeEmbeddings in Frameworks */ = {isa = PBXBuildFile; productRef = E508AF70BE5057A0D1889D86 /* GladeEmbeddings */; };
+		7AE69AC6E6197CEDFD8E3ED4 /* sample-recording.wav in Resources */ = {isa = PBXBuildFile; fileRef = A3B2B5463E9AAAD19153B216 /* sample-recording.wav */; };
+		7B411B40788CB8F6C5E883B7 /* CompactWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 869A2F9EA21CE9B199D81D18 /* CompactWorkspaceView.swift */; };
+		7BEEAF1A95E88A255DD999DA /* AnonymizeReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B43F1B8FB1B6001C67F9CC9 /* AnonymizeReviewView.swift */; };
+		7F70DDB4135278215C35C0D9 /* GladeAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = 2CD616C8A09F807310C00C32 /* GladeAssistant */; };
+		8001315816C69368DF4BC37F /* GladeAnonymize in Frameworks */ = {isa = PBXBuildFile; productRef = 6B27CB130AF687949AB56E2F /* GladeAnonymize */; };
+		83EC5A338A13CC59022CF33C /* CodebookViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDF7E08B9A00453FFB895000 /* CodebookViews.swift */; };
+		86A64877AEEFE3DFDA896AD8 /* GladeModels in Frameworks */ = {isa = PBXBuildFile; productRef = 3D260099E3ED0C94AFDD8055 /* GladeModels */; };
+		87940A79F0D7045348C35198 /* WorkspaceModel+Undo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 763E57455C2CA5A1965E39F8 /* WorkspaceModel+Undo.swift */; };
+		8A5ADCA35E42A7084C715A85 /* TranscriptRotorItems.swift in Sources */ = {isa = PBXBuildFile; fileRef = B240B05506C56C831929D06B /* TranscriptRotorItems.swift */; };
+		8B0FA762D9BE34A5480982E7 /* GladeAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = 9D48ABF34D168CC4B01EAF18 /* GladeAssistant */; };
+		8C3D3A70438384ED9B02A4C8 /* sample-interview.txt in Resources */ = {isa = PBXBuildFile; fileRef = DBAEFEC470FC3E6823D37D4A /* sample-interview.txt */; };
+		8ED625FD20A0C7DDBF90A215 /* SelectionInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD2436FBD481E1872474D7D /* SelectionInspector.swift */; };
+		900ECEDEC18BA7ECB7D32C3A /* ShareProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E808AF944EAEA171235497C /* ShareProject.swift */; };
+		918AB981693ADC5EA75E31EA /* SheetEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9A0F247D5FC4612C3EC2C9 /* SheetEditing.swift */; };
+		94EB0159A922DF7377E4DCF1 /* GladeiPadScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3678FC742CD87D8518958154 /* GladeiPadScene.swift */; };
+		952E02177D32486D8578EC04 /* GladeImport in Frameworks */ = {isa = PBXBuildFile; productRef = D18332DA3B583E5EF419E497 /* GladeImport */; };
+		978EB5C5E2626827574A6BF9 /* sample-recording.wav in Resources */ = {isa = PBXBuildFile; fileRef = A3B2B5463E9AAAD19153B216 /* sample-recording.wav */; };
+		9881645C2E19996306FE7D88 /* TranscriptRotorItems.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2365C3ADA8E05B769F837F48 /* TranscriptRotorItems.swift */; };
+		9905121070C01BB00A2E9822 /* TurnPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAAE1F744B6E97CA523593D /* TurnPlayer.swift */; };
+		99157675FEE37E3029B73379 /* Glade.icon in Resources */ = {isa = PBXBuildFile; fileRef = FB3F5E6072254311AD3F83D0 /* Glade.icon */; };
+		9B9D3DDBF552474B43BB4C6A /* WorkspaceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B059CD74E1979BA752DB6EB0 /* WorkspaceModel.swift */; };
+		9D0822F268E6D9E3AA8C56B5 /* GladeAnonymize in Frameworks */ = {isa = PBXBuildFile; productRef = B6EC66CE096231CD102E30E5 /* GladeAnonymize */; };
+		9D41EAD89B440AE9D67B2634 /* sample-project.json in Resources */ = {isa = PBXBuildFile; fileRef = F2326355B764F2BDBC2BFB7E /* sample-project.json */; };
+		9EDF83C5774A5EF2AA9EAECF /* WorkspaceModel+Undo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC25C2A9457681EDDBD6AF66 /* WorkspaceModel+Undo.swift */; };
+		9F1A540B9FCCC6840F73FF1B /* GladeImport in Frameworks */ = {isa = PBXBuildFile; productRef = D1157B7E1B311EA01A7F595A /* GladeImport */; };
+		9F964E669B41A814815B0A22 /* WorkspaceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38F53A10302E2C545B4A0577 /* WorkspaceModel.swift */; };
+		9FC35FDF55149917F56244C0 /* ProjectCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7169960956F3C9CF92DC5978 /* ProjectCards.swift */; };
+		A080E7D371582874A99F48CE /* GladeAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = C35DF1C61C3FD42F685DA8DA /* GladeAssistant */; };
+		A248FF6946B4B7DA0E5862C4 /* CleanupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B7C135345BB418D023D123 /* CleanupViews.swift */; };
+		A70902006E20BDFB12EC6B59 /* InspectorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB8DFCCBFD49897F0085B13 /* InspectorPanel.swift */; };
+		AA3C518C495FFBD25E95BDAB /* InspectorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C2025E3A385EFCA15B3BA8 /* InspectorPanel.swift */; };
+		AAE98AD6E27F037F3692BDE8 /* TranscriptViewiOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7EB249C1012CA2EF3F3490 /* TranscriptViewiOS.swift */; };
+		AC3864698BB6BC5ECD78F362 /* GladeStore in Frameworks */ = {isa = PBXBuildFile; productRef = A2BA56CB6F1A870ADD1891FB /* GladeStore */; };
+		AC69871857C4533887AEC34C /* ShareProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E808AF944EAEA171235497C /* ShareProject.swift */; };
+		AEB3A0387E97C2D1DE268CDE /* GladeCodebook in Frameworks */ = {isa = PBXBuildFile; productRef = C4B0603B046273132BF746FA /* GladeCodebook */; };
+		B27DB5FEC65AEDA66558D4E1 /* SettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37B4706F453C0032C69C1F9A /* SettingsViews.swift */; };
+		B403A5082C68FF3797863928 /* QuickCodePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 916A64C3D998B3D01EC8D334 /* QuickCodePopover.swift */; };
+		B6E74590B3915018B3E5D957 /* GladeImport in Frameworks */ = {isa = PBXBuildFile; productRef = 2DBC9F5CA75023069A358D6D /* GladeImport */; };
+		B9F7F9C31A459ACD69704C20 /* Glade.icon in Resources */ = {isa = PBXBuildFile; fileRef = FB3F5E6072254311AD3F83D0 /* Glade.icon */; };
+		BA8FAD6BDC24DC357DC659E3 /* SheetEditing.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9A0F247D5FC4612C3EC2C9 /* SheetEditing.swift */; };
+		BF40C8E738C5ECD0BBFA17F1 /* CodebookTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9598B101A06F99B10A349A4B /* CodebookTab.swift */; };
+		C114E95BC5FE5730D2C0FE60 /* TranscriptWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261FFA8672710BDFEA74904F /* TranscriptWindow.swift */; };
+		C1C8F7E46B91376E6D6694FF /* WorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C2F01C67EBC9A24E080815 /* WorkspaceView.swift */; };
+		C2EA13BD24061AA9F80CE0CE /* Licenses.md in Resources */ = {isa = PBXBuildFile; fileRef = B59BB1713301E01808C27B62 /* Licenses.md */; };
+		C34E67460244CA7430D5A3FB /* WorkspaceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B059CD74E1979BA752DB6EB0 /* WorkspaceModel.swift */; };
+		C4D4957FD8DE0176CD1995E9 /* GladeAnonymize in Frameworks */ = {isa = PBXBuildFile; productRef = FE4650272A28C3380A468780 /* GladeAnonymize */; };
+		C5AA52649342328CE38FADFB /* sample-interview.txt in Resources */ = {isa = PBXBuildFile; fileRef = DBAEFEC470FC3E6823D37D4A /* sample-interview.txt */; };
+		C6CC5DF44B23FB5ACAD07DB0 /* InspectorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB8DFCCBFD49897F0085B13 /* InspectorPanel.swift */; };
+		C700A8A070224294D07294C2 /* TeamPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA87AF0281AFB574B22C3F14 /* TeamPanels.swift */; };
+		C96E325D5B16147112F6A901 /* TranscriptWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261FFA8672710BDFEA74904F /* TranscriptWindow.swift */; };
+		D2BD72DDA12AF2DAE514EF2B /* GladeStore in Frameworks */ = {isa = PBXBuildFile; productRef = 8341024F0B37F53BC9AAF206 /* GladeStore */; };
+		D9AB21982A83752920CB82DE /* GladeStore in Frameworks */ = {isa = PBXBuildFile; productRef = B0946C384B026E87927C4D5B /* GladeStore */; };
+		DCCEC569884769EE8E30FA93 /* TurnPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAAE1F744B6E97CA523593D /* TurnPlayer.swift */; };
+		DEE91787A59912224FA78524 /* GladeShared in Frameworks */ = {isa = PBXBuildFile; productRef = A9CB430F0AFBE6B8029525D3 /* GladeShared */; };
+		E228F1C173996B1550C28CE0 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8AC4C033463CA4E2E429DE /* AppModel.swift */; };
+		E43B3B8B16EA0298CA53343F /* GladeTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 8ABADB9D8FC0144ABC277074 /* GladeTestSupport */; };
+		E5A37B82C6C434692698F235 /* DebugSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA86388E23CA4FB28BFD3CC /* DebugSnapshot.swift */; };
+		E7E2D3E874A0980A16DA968E /* Glade.icon in Resources */ = {isa = PBXBuildFile; fileRef = FB3F5E6072254311AD3F83D0 /* Glade.icon */; };
+		EB85162D1DF357EFF20417EC /* TranscriptViewiOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7EB249C1012CA2EF3F3490 /* TranscriptViewiOS.swift */; };
+		F069BDE55DC5FF5AE1CF6E89 /* TeamPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA87AF0281AFB574B22C3F14 /* TeamPanels.swift */; };
+		F1055A6EB95D2EC275DFBB2B /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5429B6A5F9D01E75D3B22F08 /* TranscriptView.swift */; };
+		F3B9A068ECDD55E3809C3B5D /* TranscriptRotorItems.swift in Sources */ = {isa = PBXBuildFile; fileRef = B240B05506C56C831929D06B /* TranscriptRotorItems.swift */; };
+		F6CC0D24ED7072C3DFCABC44 /* FilterTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5228F2FD5FE4218A377542D0 /* FilterTab.swift */; };
+		F6D06CE7234801C3B884CE57 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CFAAF53753771E942DD1C7 /* ProjectListView.swift */; };
+		F83425CE10F9D73027710594 /* GladeTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = C6973AD45E86ECD211C95ED9 /* GladeTestSupport */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0EB8DFCCBFD49897F0085B13 /* InspectorPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorPanel.swift; sourceTree = "<group>"; };
+		11EE97C3D64BC5FA94DD98A5 /* GladeiPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GladeiPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		18B7C135345BB418D023D123 /* CleanupViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanupViews.swift; sourceTree = "<group>"; };
+		1B7EB249C1012CA2EF3F3490 /* TranscriptViewiOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptViewiOS.swift; sourceTree = "<group>"; };
+		1F219176ACEFAAB8B7BDB0C7 /* FoldLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldLayout.swift; sourceTree = "<group>"; };
+		2285305512CF5B6DB194ABC4 /* ImportViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportViews.swift; sourceTree = "<group>"; };
+		2365C3ADA8E05B769F837F48 /* TranscriptRotorItems.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptRotorItems.swift; sourceTree = "<group>"; };
+		23C2025E3A385EFCA15B3BA8 /* InspectorPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorPanel.swift; sourceTree = "<group>"; };
+		2555F19F622CCB6802DABDDC /* GladeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GladeApp.swift; sourceTree = "<group>"; };
+		26004FBC6217F333DD4B2BE5 /* GladeiPad.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GladeiPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		261FFA8672710BDFEA74904F /* TranscriptWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptWindow.swift; sourceTree = "<group>"; };
+		3063C5845AA329F66722A50F /* ShareProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareProject.swift; sourceTree = "<group>"; };
+		3678FC742CD87D8518958154 /* GladeiPadScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GladeiPadScene.swift; sourceTree = "<group>"; };
+		37826FDE14F866EF810723E5 /* DeviceNoun.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceNoun.swift; sourceTree = "<group>"; };
+		37B4706F453C0032C69C1F9A /* SettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViews.swift; sourceTree = "<group>"; };
+		38F53A10302E2C545B4A0577 /* WorkspaceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceModel.swift; sourceTree = "<group>"; };
+		3AD2436FBD481E1872474D7D /* SelectionInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionInspector.swift; sourceTree = "<group>"; };
+		3F42EFB38157312EF39F60C7 /* PlaybackBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackBar.swift; sourceTree = "<group>"; };
+		4E808AF944EAEA171235497C /* ShareProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareProject.swift; sourceTree = "<group>"; };
+		51E5F0910E69A000664015FC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5228F2FD5FE4218A377542D0 /* FilterTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterTab.swift; sourceTree = "<group>"; };
+		5429B6A5F9D01E75D3B22F08 /* TranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptView.swift; sourceTree = "<group>"; };
+		565830A4587F6F16EB3973DB /* DebugDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugDemo.swift; sourceTree = "<group>"; };
+		5CC536DE03F410A881325CB6 /* Glade.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Glade.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		683E6C604647FF37B7C7A068 /* ImportFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportFlowView.swift; sourceTree = "<group>"; };
+		6B43F1B8FB1B6001C67F9CC9 /* AnonymizeReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnonymizeReviewView.swift; sourceTree = "<group>"; };
+		7169960956F3C9CF92DC5978 /* ProjectCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectCards.swift; sourceTree = "<group>"; };
+		763E57455C2CA5A1965E39F8 /* WorkspaceModel+Undo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkspaceModel+Undo.swift"; sourceTree = "<group>"; };
+		82E25DE1F961C62FB83A6493 /* TeamPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamPanels.swift; sourceTree = "<group>"; };
+		84CFAAF53753771E942DD1C7 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		869A2F9EA21CE9B199D81D18 /* CompactWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompactWorkspaceView.swift; sourceTree = "<group>"; };
+		916A64C3D998B3D01EC8D334 /* QuickCodePopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickCodePopover.swift; sourceTree = "<group>"; };
+		9598B101A06F99B10A349A4B /* CodebookTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodebookTab.swift; sourceTree = "<group>"; };
+		9F424AF30EA5BBC03DAF8313 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A3B2B5463E9AAAD19153B216 /* sample-recording.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "sample-recording.wav"; sourceTree = "<group>"; };
+		A772B274345F564BBE5B3328 /* SettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViews.swift; sourceTree = "<group>"; };
+		AA87AF0281AFB574B22C3F14 /* TeamPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamPanels.swift; sourceTree = "<group>"; };
+		AC25C2A9457681EDDBD6AF66 /* WorkspaceModel+Undo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkspaceModel+Undo.swift"; sourceTree = "<group>"; };
+		ADA5767F9F0B825206C7FA60 /* PlaybackBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackBar.swift; sourceTree = "<group>"; };
+		AF493775B755A6D1DD259BDE /* AppModel+Sharing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Sharing.swift"; sourceTree = "<group>"; };
+		B059CD74E1979BA752DB6EB0 /* WorkspaceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceModel.swift; sourceTree = "<group>"; };
+		B11DAED2D2EB9AF799182965 /* TurnPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurnPlayer.swift; sourceTree = "<group>"; };
+		B240B05506C56C831929D06B /* TranscriptRotorItems.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptRotorItems.swift; sourceTree = "<group>"; };
+		B59BB1713301E01808C27B62 /* Licenses.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Licenses.md; sourceTree = "<group>"; };
+		BBAAE1F744B6E97CA523593D /* TurnPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurnPlayer.swift; sourceTree = "<group>"; };
+		BDF7E08B9A00453FFB895000 /* CodebookViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodebookViews.swift; sourceTree = "<group>"; };
+		C99321B0CDB15465ACE70E3D /* glade */ = {isa = PBXFileReference; lastKnownFileType = folder; name = glade; path = .; sourceTree = SOURCE_ROOT; };
+		CB8AC4C033463CA4E2E429DE /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		DA9A0F247D5FC4612C3EC2C9 /* SheetEditing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetEditing.swift; sourceTree = "<group>"; };
+		DB7DB1E4803798E81CD48991 /* QuickCodePopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickCodePopover.swift; sourceTree = "<group>"; };
+		DBAEFEC470FC3E6823D37D4A /* sample-interview.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "sample-interview.txt"; sourceTree = "<group>"; };
+		E5A91D6005242DF5B736836D /* AppModel+Sharing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Sharing.swift"; sourceTree = "<group>"; };
+		E6C2F01C67EBC9A24E080815 /* WorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceView.swift; sourceTree = "<group>"; };
+		F2326355B764F2BDBC2BFB7E /* sample-project.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "sample-project.json"; sourceTree = "<group>"; };
+		F758AA02E9D00C19293E1F00 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		FB3F5E6072254311AD3F83D0 /* Glade.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = Glade.icon; sourceTree = "<group>"; };
+		FDA86388E23CA4FB28BFD3CC /* DebugSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSnapshot.swift; sourceTree = "<group>"; };
+		FF405BD6970731A6BB64512D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2E1E6C92227E5B3F4DD8FD83 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2BD72DDA12AF2DAE514EF2B /* GladeStore in Frameworks */,
+				24D5B5C43DA4D4ACC72865BC /* GladeShared in Frameworks */,
+				1D5E433E2CCDB3709EB18207 /* GladeModels in Frameworks */,
+				8001315816C69368DF4BC37F /* GladeAnonymize in Frameworks */,
+				952E02177D32486D8578EC04 /* GladeImport in Frameworks */,
+				607B3D1F2E25744389E5C25D /* GladeCodebook in Frameworks */,
+				783999414EFAA75BC49293E6 /* GladeEmbeddings in Frameworks */,
+				8B0FA762D9BE34A5480982E7 /* GladeAssistant in Frameworks */,
+				4450F810990DA2081B8CE576 /* GladeCollab in Frameworks */,
+				F83425CE10F9D73027710594 /* GladeTestSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A26D720C2D36C7159A3C5174 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC3864698BB6BC5ECD78F362 /* GladeStore in Frameworks */,
+				240C0283FF3CC9C4A54AD393 /* GladeShared in Frameworks */,
+				86A64877AEEFE3DFDA896AD8 /* GladeModels in Frameworks */,
+				9D0822F268E6D9E3AA8C56B5 /* GladeAnonymize in Frameworks */,
+				9F1A540B9FCCC6840F73FF1B /* GladeImport in Frameworks */,
+				6350956B3F529411153E164E /* GladeCodebook in Frameworks */,
+				433AC23DF72C40FBA65C8ACF /* GladeEmbeddings in Frameworks */,
+				A080E7D371582874A99F48CE /* GladeAssistant in Frameworks */,
+				5AB831152BB3881BB5D47211 /* GladeCollab in Frameworks */,
+				E43B3B8B16EA0298CA53343F /* GladeTestSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E82447CC07884738318F3065 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9AB21982A83752920CB82DE /* GladeStore in Frameworks */,
+				DEE91787A59912224FA78524 /* GladeShared in Frameworks */,
+				10A36A823C8DAF87A366AF60 /* GladeModels in Frameworks */,
+				C4D4957FD8DE0176CD1995E9 /* GladeAnonymize in Frameworks */,
+				B6E74590B3915018B3E5D957 /* GladeImport in Frameworks */,
+				AEB3A0387E97C2D1DE268CDE /* GladeCodebook in Frameworks */,
+				515587AF0D9DF6480178CF9F /* GladeEmbeddings in Frameworks */,
+				7F70DDB4135278215C35C0D9 /* GladeAssistant in Frameworks */,
+				6F417456F7B5116687F9179E /* GladeCollab in Frameworks */,
+				262379A327C38AA61015C794 /* GladeTestSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1EEC851A07878D2B82DDE996 /* GladeiPad */ = {
+			isa = PBXGroup;
+			children = (
+				CB8AC4C033463CA4E2E429DE /* AppModel.swift */,
+				E5A91D6005242DF5B736836D /* AppModel+Sharing.swift */,
+				51E5F0910E69A000664015FC /* Assets.xcassets */,
+				565830A4587F6F16EB3973DB /* DebugDemo.swift */,
+				37826FDE14F866EF810723E5 /* DeviceNoun.swift */,
+				1F219176ACEFAAB8B7BDB0C7 /* FoldLayout.swift */,
+				3678FC742CD87D8518958154 /* GladeiPadScene.swift */,
+				B240B05506C56C831929D06B /* TranscriptRotorItems.swift */,
+				BBAAE1F744B6E97CA523593D /* TurnPlayer.swift */,
+				B059CD74E1979BA752DB6EB0 /* WorkspaceModel.swift */,
+				763E57455C2CA5A1965E39F8 /* WorkspaceModel+Undo.swift */,
+				73489E4DCC920BB3AC6189FA /* Views */,
+			);
+			path = GladeiPad;
+			sourceTree = "<group>";
+		};
+		23CB5EF00F146A468434480E /* Workspace */ = {
+			isa = PBXGroup;
+			children = (
+				9598B101A06F99B10A349A4B /* CodebookTab.swift */,
+				5228F2FD5FE4218A377542D0 /* FilterTab.swift */,
+				23C2025E3A385EFCA15B3BA8 /* InspectorPanel.swift */,
+				3F42EFB38157312EF39F60C7 /* PlaybackBar.swift */,
+				DB7DB1E4803798E81CD48991 /* QuickCodePopover.swift */,
+				82E25DE1F961C62FB83A6493 /* TeamPanels.swift */,
+				5429B6A5F9D01E75D3B22F08 /* TranscriptView.swift */,
+				E6C2F01C67EBC9A24E080815 /* WorkspaceView.swift */,
+			);
+			path = Workspace;
+			sourceTree = "<group>";
+		};
+		2FE51A4CE6F5CFAC28E40206 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5CC536DE03F410A881325CB6 /* Glade.app */,
+				26004FBC6217F333DD4B2BE5 /* GladeiPad.app */,
+				11EE97C3D64BC5FA94DD98A5 /* GladeiPhone.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		49473E68E6DEBC86FC8B6394 = {
+			isa = PBXGroup;
+			children = (
+				4B5488A8FC43D944CC3DAF57 /* Config */,
+				7647641E742C2461AF86D42C /* Glade */,
+				1EEC851A07878D2B82DDE996 /* GladeiPad */,
+				EAD66D5DE71D4C9A56E2DF08 /* GladeiPhone */,
+				76BF5CF70DDCA71048B9A090 /* Packages */,
+				2FE51A4CE6F5CFAC28E40206 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4B5488A8FC43D944CC3DAF57 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				F758AA02E9D00C19293E1F00 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		524C23C323E9045A2EC7F6A7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				84CFAAF53753771E942DD1C7 /* ProjectListView.swift */,
+				3063C5845AA329F66722A50F /* ShareProject.swift */,
+				5FA7955456A915ABC964B127 /* Import */,
+				FB2DAB0A914E377757109F88 /* Settings */,
+				23CB5EF00F146A468434480E /* Workspace */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5FA7955456A915ABC964B127 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				6B43F1B8FB1B6001C67F9CC9 /* AnonymizeReviewView.swift */,
+				683E6C604647FF37B7C7A068 /* ImportFlowView.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		73489E4DCC920BB3AC6189FA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				18B7C135345BB418D023D123 /* CleanupViews.swift */,
+				BDF7E08B9A00453FFB895000 /* CodebookViews.swift */,
+				869A2F9EA21CE9B199D81D18 /* CompactWorkspaceView.swift */,
+				2285305512CF5B6DB194ABC4 /* ImportViews.swift */,
+				0EB8DFCCBFD49897F0085B13 /* InspectorPanel.swift */,
+				ADA5767F9F0B825206C7FA60 /* PlaybackBar.swift */,
+				7169960956F3C9CF92DC5978 /* ProjectCards.swift */,
+				916A64C3D998B3D01EC8D334 /* QuickCodePopover.swift */,
+				3AD2436FBD481E1872474D7D /* SelectionInspector.swift */,
+				A772B274345F564BBE5B3328 /* SettingsViews.swift */,
+				4E808AF944EAEA171235497C /* ShareProject.swift */,
+				DA9A0F247D5FC4612C3EC2C9 /* SheetEditing.swift */,
+				AA87AF0281AFB574B22C3F14 /* TeamPanels.swift */,
+				1B7EB249C1012CA2EF3F3490 /* TranscriptViewiOS.swift */,
+				261FFA8672710BDFEA74904F /* TranscriptWindow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7647641E742C2461AF86D42C /* Glade */ = {
+			isa = PBXGroup;
+			children = (
+				FF405BD6970731A6BB64512D /* AppModel.swift */,
+				AF493775B755A6D1DD259BDE /* AppModel+Sharing.swift */,
+				FDA86388E23CA4FB28BFD3CC /* DebugSnapshot.swift */,
+				FB3F5E6072254311AD3F83D0 /* Glade.icon */,
+				2555F19F622CCB6802DABDDC /* GladeApp.swift */,
+				2365C3ADA8E05B769F837F48 /* TranscriptRotorItems.swift */,
+				B11DAED2D2EB9AF799182965 /* TurnPlayer.swift */,
+				38F53A10302E2C545B4A0577 /* WorkspaceModel.swift */,
+				AC25C2A9457681EDDBD6AF66 /* WorkspaceModel+Undo.swift */,
+				E3ED4CACDEC653CFC9A3D914 /* Resources */,
+				524C23C323E9045A2EC7F6A7 /* Views */,
+			);
+			path = Glade;
+			sourceTree = "<group>";
+		};
+		76BF5CF70DDCA71048B9A090 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C99321B0CDB15465ACE70E3D /* glade */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		E3ED4CACDEC653CFC9A3D914 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B59BB1713301E01808C27B62 /* Licenses.md */,
+				DBAEFEC470FC3E6823D37D4A /* sample-interview.txt */,
+				F2326355B764F2BDBC2BFB7E /* sample-project.json */,
+				A3B2B5463E9AAAD19153B216 /* sample-recording.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EAD66D5DE71D4C9A56E2DF08 /* GladeiPhone */ = {
+			isa = PBXGroup;
+			children = (
+				9F424AF30EA5BBC03DAF8313 /* Assets.xcassets */,
+			);
+			path = GladeiPhone;
+			sourceTree = "<group>";
+		};
+		FB2DAB0A914E377757109F88 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				37B4706F453C0032C69C1F9A /* SettingsViews.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59D68B992F3EC3388BC88EC9 /* GladeiPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2165C79A22DCD22F49B52F42 /* Build configuration list for PBXNativeTarget "GladeiPhone" */;
+			buildPhases = (
+				CDD97573AD7566C63DAE59D0 /* Sources */,
+				0A0782D847C5289F074A4C56 /* Resources */,
+				A26D720C2D36C7159A3C5174 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GladeiPhone;
+			packageProductDependencies = (
+				A2BA56CB6F1A870ADD1891FB /* GladeStore */,
+				62C042F24C2FF39323BAE201 /* GladeShared */,
+				3D260099E3ED0C94AFDD8055 /* GladeModels */,
+				B6EC66CE096231CD102E30E5 /* GladeAnonymize */,
+				D1157B7E1B311EA01A7F595A /* GladeImport */,
+				E2093A375582B1643D9EDF0D /* GladeCodebook */,
+				E037D40118A5313C27FD2FA5 /* GladeEmbeddings */,
+				C35DF1C61C3FD42F685DA8DA /* GladeAssistant */,
+				4DF020C35D17DD6CE46C3C8D /* GladeCollab */,
+				8ABADB9D8FC0144ABC277074 /* GladeTestSupport */,
+			);
+			productName = GladeiPhone;
+			productReference = 11EE97C3D64BC5FA94DD98A5 /* GladeiPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8A2293D6C8826151D98013F5 /* Glade */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 616F680F74406DB9B22618F5 /* Build configuration list for PBXNativeTarget "Glade" */;
+			buildPhases = (
+				66F2896E83A602231B6D367F /* Sources */,
+				7423E8F3E0579CAB603AAE16 /* Resources */,
+				2E1E6C92227E5B3F4DD8FD83 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Glade;
+			packageProductDependencies = (
+				8341024F0B37F53BC9AAF206 /* GladeStore */,
+				1299C2136612CB781AA49B46 /* GladeShared */,
+				AF5238E7D4F63FB53D0D6332 /* GladeModels */,
+				6B27CB130AF687949AB56E2F /* GladeAnonymize */,
+				D18332DA3B583E5EF419E497 /* GladeImport */,
+				8E9B9FC6756CC72A2F0A68E9 /* GladeCodebook */,
+				E508AF70BE5057A0D1889D86 /* GladeEmbeddings */,
+				9D48ABF34D168CC4B01EAF18 /* GladeAssistant */,
+				06E302FDA2071E6015011C61 /* GladeCollab */,
+				C6973AD45E86ECD211C95ED9 /* GladeTestSupport */,
+			);
+			productName = Glade;
+			productReference = 5CC536DE03F410A881325CB6 /* Glade.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CEB8F11B0D8F235D7ADCE883 /* GladeiPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 545DA032ADDAFEFAF115EA74 /* Build configuration list for PBXNativeTarget "GladeiPad" */;
+			buildPhases = (
+				C24D970AC7239F951C5B9537 /* Sources */,
+				A2926D853DC23F3A1210DA2B /* Resources */,
+				E82447CC07884738318F3065 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GladeiPad;
+			packageProductDependencies = (
+				B0946C384B026E87927C4D5B /* GladeStore */,
+				A9CB430F0AFBE6B8029525D3 /* GladeShared */,
+				636340D8B85F70E09D0B9486 /* GladeModels */,
+				FE4650272A28C3380A468780 /* GladeAnonymize */,
+				2DBC9F5CA75023069A358D6D /* GladeImport */,
+				C4B0603B046273132BF746FA /* GladeCodebook */,
+				7EC54181C64B57807EB2340A /* GladeEmbeddings */,
+				2CD616C8A09F807310C00C32 /* GladeAssistant */,
+				48C7C144620A61C1641FECB4 /* GladeCollab */,
+				7B2A0B43EF9842C75E3A25B3 /* GladeTestSupport */,
+			);
+			productName = GladeiPad;
+			productReference = 26004FBC6217F333DD4B2BE5 /* GladeiPad.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8E1429CAA3E179AD7B37CF98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					59D68B992F3EC3388BC88EC9 = {
+						DevelopmentTeam = "$(GLADE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+					8A2293D6C8826151D98013F5 = {
+						DevelopmentTeam = "$(GLADE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+					CEB8F11B0D8F235D7ADCE883 = {
+						DevelopmentTeam = "$(GLADE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 86FD13E02BC016000BDFE3B2 /* Build configuration list for PBXProject "Glade" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 49473E68E6DEBC86FC8B6394;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2D6B731C855D088D1E3067B1 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2FE51A4CE6F5CFAC28E40206 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A2293D6C8826151D98013F5 /* Glade */,
+				CEB8F11B0D8F235D7ADCE883 /* GladeiPad */,
+				59D68B992F3EC3388BC88EC9 /* GladeiPhone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A0782D847C5289F074A4C56 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49B64D9EC36F80EFA52AB7AA /* Assets.xcassets in Resources */,
+				B9F7F9C31A459ACD69704C20 /* Glade.icon in Resources */,
+				0360EABAAD24E01A1A156323 /* sample-interview.txt in Resources */,
+				9D41EAD89B440AE9D67B2634 /* sample-project.json in Resources */,
+				978EB5C5E2626827574A6BF9 /* sample-recording.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7423E8F3E0579CAB603AAE16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99157675FEE37E3029B73379 /* Glade.icon in Resources */,
+				C2EA13BD24061AA9F80CE0CE /* Licenses.md in Resources */,
+				8C3D3A70438384ED9B02A4C8 /* sample-interview.txt in Resources */,
+				649F5FDC741D735BE993697E /* sample-project.json in Resources */,
+				7AE69AC6E6197CEDFD8E3ED4 /* sample-recording.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2926D853DC23F3A1210DA2B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A0400550DA70E00BB6B1495 /* Assets.xcassets in Resources */,
+				E7E2D3E874A0980A16DA968E /* Glade.icon in Resources */,
+				C5AA52649342328CE38FADFB /* sample-interview.txt in Resources */,
+				733F48E0163F5A785C1F46AA /* sample-project.json in Resources */,
+				4437B54752C5103C5E1811FB /* sample-recording.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		66F2896E83A602231B6D367F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BEEAF1A95E88A255DD999DA /* AnonymizeReviewView.swift in Sources */,
+				5B49B3B3F3951785B635AFB9 /* AppModel+Sharing.swift in Sources */,
+				1D357149BE3F4AA9D863B625 /* AppModel.swift in Sources */,
+				BF40C8E738C5ECD0BBFA17F1 /* CodebookTab.swift in Sources */,
+				E5A37B82C6C434692698F235 /* DebugSnapshot.swift in Sources */,
+				F6CC0D24ED7072C3DFCABC44 /* FilterTab.swift in Sources */,
+				4FFA9B77B01B28BBCE633183 /* GladeApp.swift in Sources */,
+				08FC2D04C58D3C1E28D3A646 /* ImportFlowView.swift in Sources */,
+				AA3C518C495FFBD25E95BDAB /* InspectorPanel.swift in Sources */,
+				49F5AEBDC1FF7A3E24D604D2 /* PlaybackBar.swift in Sources */,
+				F6D06CE7234801C3B884CE57 /* ProjectListView.swift in Sources */,
+				50ABF452EFBB094662D9868E /* QuickCodePopover.swift in Sources */,
+				B27DB5FEC65AEDA66558D4E1 /* SettingsViews.swift in Sources */,
+				0DFC96FB1C956322401572DC /* ShareProject.swift in Sources */,
+				30EA49BE3FA125E85B618D83 /* TeamPanels.swift in Sources */,
+				9881645C2E19996306FE7D88 /* TranscriptRotorItems.swift in Sources */,
+				F1055A6EB95D2EC275DFBB2B /* TranscriptView.swift in Sources */,
+				4EE04DB7EE3A5DAA435DAF0C /* TurnPlayer.swift in Sources */,
+				9EDF83C5774A5EF2AA9EAECF /* WorkspaceModel+Undo.swift in Sources */,
+				9F964E669B41A814815B0A22 /* WorkspaceModel.swift in Sources */,
+				C1C8F7E46B91376E6D6694FF /* WorkspaceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C24D970AC7239F951C5B9537 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5114BBE1D10AB0423302B180 /* AppModel+Sharing.swift in Sources */,
+				E228F1C173996B1550C28CE0 /* AppModel.swift in Sources */,
+				538F9F0A4CB3E33E04F25456 /* CleanupViews.swift in Sources */,
+				83EC5A338A13CC59022CF33C /* CodebookViews.swift in Sources */,
+				7B411B40788CB8F6C5E883B7 /* CompactWorkspaceView.swift in Sources */,
+				6E873647FAA62B9F9D66622C /* DebugDemo.swift in Sources */,
+				234A019F04AF8ECB42E510AA /* DeviceNoun.swift in Sources */,
+				061C776F1121C042966F29D4 /* FoldLayout.swift in Sources */,
+				94EB0159A922DF7377E4DCF1 /* GladeiPadScene.swift in Sources */,
+				30B4EF8C75B807FB3BC4A0A4 /* ImportViews.swift in Sources */,
+				A70902006E20BDFB12EC6B59 /* InspectorPanel.swift in Sources */,
+				487B8BE4ABAB0703EAFC1566 /* PlaybackBar.swift in Sources */,
+				9FC35FDF55149917F56244C0 /* ProjectCards.swift in Sources */,
+				B403A5082C68FF3797863928 /* QuickCodePopover.swift in Sources */,
+				8ED625FD20A0C7DDBF90A215 /* SelectionInspector.swift in Sources */,
+				3E51E5A3A1993DFF9855F8EB /* SettingsViews.swift in Sources */,
+				900ECEDEC18BA7ECB7D32C3A /* ShareProject.swift in Sources */,
+				BA8FAD6BDC24DC357DC659E3 /* SheetEditing.swift in Sources */,
+				C700A8A070224294D07294C2 /* TeamPanels.swift in Sources */,
+				F3B9A068ECDD55E3809C3B5D /* TranscriptRotorItems.swift in Sources */,
+				AAE98AD6E27F037F3692BDE8 /* TranscriptViewiOS.swift in Sources */,
+				C96E325D5B16147112F6A901 /* TranscriptWindow.swift in Sources */,
+				9905121070C01BB00A2E9822 /* TurnPlayer.swift in Sources */,
+				87940A79F0D7045348C35198 /* WorkspaceModel+Undo.swift in Sources */,
+				C34E67460244CA7430D5A3FB /* WorkspaceModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDD97573AD7566C63DAE59D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21567B1B068A00A194427C0F /* AppModel+Sharing.swift in Sources */,
+				42A78FDB676D6BEC393AF51A /* AppModel.swift in Sources */,
+				A248FF6946B4B7DA0E5862C4 /* CleanupViews.swift in Sources */,
+				72B1DD22E7D7FD2006C7C23F /* CodebookViews.swift in Sources */,
+				6EE4AA73B6D5618FA69F9A46 /* CompactWorkspaceView.swift in Sources */,
+				0FE808A4D7B9DBF6389E2CBA /* DebugDemo.swift in Sources */,
+				620F47B990BFD1ACEED81096 /* DeviceNoun.swift in Sources */,
+				63EF4A0241DCFBFC0FB498A6 /* FoldLayout.swift in Sources */,
+				06FE5766F1D74A81D09CAE1B /* GladeiPadScene.swift in Sources */,
+				23616B6AD38713C77E8A8FAA /* ImportViews.swift in Sources */,
+				C6CC5DF44B23FB5ACAD07DB0 /* InspectorPanel.swift in Sources */,
+				1592D97A689573C7CCB546CB /* PlaybackBar.swift in Sources */,
+				11968B102A8E6789328F13F7 /* ProjectCards.swift in Sources */,
+				730D60DFFB5A574DBD57B04A /* QuickCodePopover.swift in Sources */,
+				7771C30D5D3C359A9DDB4B2C /* SelectionInspector.swift in Sources */,
+				08F6889658BBB1505F824A68 /* SettingsViews.swift in Sources */,
+				AC69871857C4533887AEC34C /* ShareProject.swift in Sources */,
+				918AB981693ADC5EA75E31EA /* SheetEditing.swift in Sources */,
+				F069BDE55DC5FF5AE1CF6E89 /* TeamPanels.swift in Sources */,
+				8A5ADCA35E42A7084C715A85 /* TranscriptRotorItems.swift in Sources */,
+				EB85162D1DF357EFF20417EC /* TranscriptViewiOS.swift in Sources */,
+				C114E95BC5FE5730D2C0FE60 /* TranscriptWindow.swift in Sources */,
+				DCCEC569884769EE8E30FA93 /* TurnPlayer.swift in Sources */,
+				6F4874070880FB38601741D3 /* WorkspaceModel+Undo.swift in Sources */,
+				9B9D3DDBF552474B43BB4C6A /* WorkspaceModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		18CE91F26E4FDD43E4D2BFF1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				CODE_SIGN_ENTITLEMENTS = Glade/Glade.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Glade/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade";
+				PRODUCT_NAME = Glade;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		23C7B378D004F0B7CE515378 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GladeiPhone/GladeiPhone.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GladeiPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade.iphone";
+				PRODUCT_NAME = GladeiPhone;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3F8031C1257DA59BDF2467FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F758AA02E9D00C19293E1F00 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(GLADE_DEVELOPMENT_TEAM)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GLADE_CLOUDKIT_CONTAINER_NO = "";
+				GLADE_CLOUDKIT_CONTAINER_YES = "iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade";
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		58385B0D0CFFA6D7E638E42C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F758AA02E9D00C19293E1F00 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(GLADE_DEVELOPMENT_TEAM)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GLADE_CLOUDKIT_CONTAINER_NO = "";
+				GLADE_CLOUDKIT_CONTAINER_YES = "iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade";
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7814F433D0EEA66EACF4D0C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				CODE_SIGN_ENTITLEMENTS = Glade/Glade.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Glade/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade";
+				PRODUCT_NAME = Glade;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7E5023023D47BB6752566982 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GladeiPhone/GladeiPhone.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GladeiPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade.iphone";
+				PRODUCT_NAME = GladeiPhone;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FA36218844BF8AA329FB266 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GladeiPad/GladeiPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GladeiPad/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade.ipad";
+				PRODUCT_NAME = GladeiPad;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		A497DABA4A2314AC41881DEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Glade;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GladeiPad/GladeiPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GladeiPad/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GLADE_BUNDLE_ID_PREFIX).glade.ipad";
+				PRODUCT_NAME = GladeiPad;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2165C79A22DCD22F49B52F42 /* Build configuration list for PBXNativeTarget "GladeiPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5023023D47BB6752566982 /* Debug */,
+				23C7B378D004F0B7CE515378 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		545DA032ADDAFEFAF115EA74 /* Build configuration list for PBXNativeTarget "GladeiPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A497DABA4A2314AC41881DEC /* Debug */,
+				8FA36218844BF8AA329FB266 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		616F680F74406DB9B22618F5 /* Build configuration list for PBXNativeTarget "Glade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7814F433D0EEA66EACF4D0C7 /* Debug */,
+				18CE91F26E4FDD43E4D2BFF1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86FD13E02BC016000BDFE3B2 /* Build configuration list for PBXProject "Glade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F8031C1257DA59BDF2467FF /* Debug */,
+				58385B0D0CFFA6D7E638E42C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2D6B731C855D088D1E3067B1 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		06E302FDA2071E6015011C61 /* GladeCollab */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCollab;
+		};
+		1299C2136612CB781AA49B46 /* GladeShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeShared;
+		};
+		2CD616C8A09F807310C00C32 /* GladeAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAssistant;
+		};
+		2DBC9F5CA75023069A358D6D /* GladeImport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeImport;
+		};
+		3D260099E3ED0C94AFDD8055 /* GladeModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeModels;
+		};
+		48C7C144620A61C1641FECB4 /* GladeCollab */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCollab;
+		};
+		4DF020C35D17DD6CE46C3C8D /* GladeCollab */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCollab;
+		};
+		62C042F24C2FF39323BAE201 /* GladeShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeShared;
+		};
+		636340D8B85F70E09D0B9486 /* GladeModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeModels;
+		};
+		6B27CB130AF687949AB56E2F /* GladeAnonymize */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAnonymize;
+		};
+		7B2A0B43EF9842C75E3A25B3 /* GladeTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeTestSupport;
+		};
+		7EC54181C64B57807EB2340A /* GladeEmbeddings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeEmbeddings;
+		};
+		8341024F0B37F53BC9AAF206 /* GladeStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeStore;
+		};
+		8ABADB9D8FC0144ABC277074 /* GladeTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeTestSupport;
+		};
+		8E9B9FC6756CC72A2F0A68E9 /* GladeCodebook */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCodebook;
+		};
+		9D48ABF34D168CC4B01EAF18 /* GladeAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAssistant;
+		};
+		A2BA56CB6F1A870ADD1891FB /* GladeStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeStore;
+		};
+		A9CB430F0AFBE6B8029525D3 /* GladeShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeShared;
+		};
+		AF5238E7D4F63FB53D0D6332 /* GladeModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeModels;
+		};
+		B0946C384B026E87927C4D5B /* GladeStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeStore;
+		};
+		B6EC66CE096231CD102E30E5 /* GladeAnonymize */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAnonymize;
+		};
+		C35DF1C61C3FD42F685DA8DA /* GladeAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAssistant;
+		};
+		C4B0603B046273132BF746FA /* GladeCodebook */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCodebook;
+		};
+		C6973AD45E86ECD211C95ED9 /* GladeTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeTestSupport;
+		};
+		D1157B7E1B311EA01A7F595A /* GladeImport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeImport;
+		};
+		D18332DA3B583E5EF419E497 /* GladeImport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeImport;
+		};
+		E037D40118A5313C27FD2FA5 /* GladeEmbeddings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeEmbeddings;
+		};
+		E2093A375582B1643D9EDF0D /* GladeCodebook */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeCodebook;
+		};
+		E508AF70BE5057A0D1889D86 /* GladeEmbeddings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeEmbeddings;
+		};
+		FE4650272A28C3380A468780 /* GladeAnonymize */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GladeAnonymize;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8E1429CAA3E179AD7B37CF98 /* Project object */;
+}

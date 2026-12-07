@@ -1,0 +1,276 @@
+[
+  {
+    "text": "My name is Maria Delgado and I have taught statistics at Lakeview Community College for nine years. Most of my students commute from Fresno.",
+    "identifiers": [
+      {
+        "start": 11,
+        "end": 24,
+        "category": "person",
+        "kind": "direct"
+      },
+      {
+        "start": 57,
+        "end": 83,
+        "category": "organization",
+        "kind": "direct"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "category": "place",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "You can reach me at j.okafor@lakeview-cc.example.edu if you need the syllabus. I am usually in the office on Tuesdays and Thursdays.",
+    "identifiers": [
+      {
+        "start": 20,
+        "end": 52,
+        "category": "other",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "I'm 34, so I remember being terrified of statistics myself. That memory shapes how I run the first week.",
+    "identifiers": [
+      {
+        "start": 0,
+        "end": 6,
+        "category": "other",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "Being the only statistics lecturer at a tribal college, I end up teaching every quantitative course we offer. There is nobody to split the load with.",
+    "identifiers": [
+      {
+        "start": 6,
+        "end": 54,
+        "category": "other",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "Our whole lab moved online after the 2019 lab fire in our building. We lost two years of student data that semester. Some of it we never recovered.",
+    "identifiers": [
+      {
+        "start": 33,
+        "end": 66,
+        "category": "other",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "I talked it over with my sister, who chairs the department, and she agreed to let me pilot the new assignment. It went better than either of us expected.",
+    "identifiers": [
+      {
+        "start": 22,
+        "end": 58,
+        "category": "person",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "The AI policy changed on March 3, 2021, right in the middle of the term. Students had to resubmit everything through the new portal.",
+    "identifiers": [
+      {
+        "start": 25,
+        "end": 38,
+        "category": "other",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "Call the department office at (805) 555-0142 and ask for Kevin Tran. He handles all the software licenses for Ridgeline State University.",
+    "identifiers": [
+      {
+        "start": 30,
+        "end": 44,
+        "category": "other",
+        "kind": "direct"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "category": "person",
+        "kind": "direct"
+      },
+      {
+        "start": 110,
+        "end": 136,
+        "category": "organization",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "When I was at Bellhaven College in Duluth, we had no budget for software at all. We did everything in free spreadsheets.",
+    "identifiers": [
+      {
+        "start": 14,
+        "end": 31,
+        "category": "organization",
+        "kind": "direct"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "category": "place",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "I coordinate the only nursing statistics course offered in the county. If something goes wrong, every nursing student in the region feels it.",
+    "identifiers": [
+      {
+        "start": 13,
+        "end": 69,
+        "category": "other",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "My co-instructor Priya Raman built the dataset from hospital discharge records. We checked it with the privacy officer, who is also my former advisor before using it.",
+    "identifiers": [
+      {
+        "start": 17,
+        "end": 28,
+        "category": "person",
+        "kind": "direct"
+      },
+      {
+        "start": 99,
+        "end": 149,
+        "category": "person",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "I grew up in the trailer park behind the old cannery on Route 9, so I bring that into how I talk about poverty data. Students know where I am coming from.",
+    "identifiers": [
+      {
+        "start": 10,
+        "end": 63,
+        "category": "place",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "The data came from the Westbrook County Health Survey. We got access through a contact at Marlow University.",
+    "identifiers": [
+      {
+        "start": 19,
+        "end": 53,
+        "category": "organization",
+        "kind": "direct"
+      },
+      {
+        "start": 90,
+        "end": 107,
+        "category": "organization",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "I was the instructor who won the teaching award the year the dean resigned. People still bring it up at meetings. It makes me a little self-conscious about trying new things.",
+    "identifiers": [
+      {
+        "start": 6,
+        "end": 74,
+        "category": "other",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "After my daughter was born on June 14, 2020, I moved everything to recorded lectures. I never moved back.",
+    "identifiers": [
+      {
+        "start": 30,
+        "end": 43,
+        "category": "other",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "Send questions to tbaptiste@corriganstate.example.edu or text me at (612) 555-0187. I answer much faster by text.",
+    "identifiers": [
+      {
+        "start": 18,
+        "end": 53,
+        "category": "other",
+        "kind": "direct"
+      },
+      {
+        "start": 68,
+        "end": 82,
+        "category": "other",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "We run our labs out of the converted grain elevator on the north side of campus. It is freezing in winter and the wifi is terrible.",
+    "identifiers": [
+      {
+        "start": 23,
+        "end": 79,
+        "category": "place",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "My husband, Tomas Reyes, also teaches here, so we compare notes on student anxiety at dinner. He sees the same patterns in chemistry.",
+    "identifiers": [
+      {
+        "start": 12,
+        "end": 23,
+        "category": "person",
+        "kind": "direct"
+      }
+    ]
+  },
+  {
+    "text": "I am the department's first and only Deaf faculty member, and I caption all my own videos. The automatic captioning still mangles statistical terms.",
+    "identifiers": [
+      {
+        "start": 5,
+        "end": 56,
+        "category": "other",
+        "kind": "indirect"
+      }
+    ]
+  },
+  {
+    "text": "I'm 52 and I have been teaching in Bakersfield since the late nineties. I have seen three different stats packages come and go.",
+    "identifiers": [
+      {
+        "start": 0,
+        "end": 6,
+        "category": "other",
+        "kind": "direct"
+      },
+      {
+        "start": 35,
+        "end": 46,
+        "category": "place",
+        "kind": "direct"
+      }
+    ]
+  }
+]

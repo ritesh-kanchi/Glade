@@ -1,0 +1,4 @@
+# Python packages for scripts/make_figures.py and scripts/make_hero.py.
+# Install: python3 -m pip install -r scripts/requirements.txt
+matplotlib==3.11.2
+pillow==12.1.0

@@ -1,0 +1,2057 @@
+{
+  "project": {
+    "name": "Teaching with Data (sample)",
+    "modelPolicy": "onDeviceOnly"
+  },
+  "codes": [
+    {
+      "id": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "name": "AI trust",
+      "definition": "Statements about how far the participant or their students rely on or believe the output of AI tools.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "name": "Trust in AI",
+      "definition": "Expressions of confidence or doubt in the correctness of AI-generated answers, code, or explanations.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "name": "Workarounds",
+      "definition": "Ways instructors or students get around limitations of software or tools, such as missing features, size caps, or timeouts. Excludes ways of getting around institutional policy, which belong under Policy friction.",
+      "definitionRevision": 1
+    },
+    {
+      "id": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "name": "Policy friction",
+      "definition": "Tension between teaching goals and institutional, departmental, or legal rules, including rules about AI use and data access.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "name": "Student anxiety",
+      "definition": "Student fear, avoidance, or stress related to statistics, math, or working with data.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "name": "Data cleaning burden",
+      "definition": "Time and effort spent preparing, recoding, or fixing data before analysis can begin.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "name": "Peer learning",
+      "definition": "Students learning from or explaining material to one another.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "name": "Assessment design",
+      "definition": "Instructor decisions about the format and structure of graded assessments. Excludes routine grading logistics.",
+      "definitionRevision": 1
+    },
+    {
+      "id": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "name": "Tool choice",
+      "definition": "Which software or platforms are used for analysis and why they were chosen.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "name": "Time pressure",
+      "definition": "Limits on instructor or student time that shape what can be taught or practiced.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "name": "Reproducibility",
+      "definition": "Practices that make an analysis repeatable, such as scripts, rerunnable notebooks, or documented steps.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "name": "Institutional support",
+      "definition": "Help, resources, or guidance provided (or not provided) by the institution, IT, or teaching centers.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "name": "Ethics of data",
+      "definition": "Concerns about privacy, consent, harm, or representation in the data students analyze.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "82ac3ab9-05df-596e-a599-9083e1994f89",
+      "name": "Visualization",
+      "definition": "Use of plots and charts for exploring, checking, or communicating data.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "name": "Prior preparation",
+      "definition": "The math or statistics background students bring into the course.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "ad7d9861-a1e2-5d6a-bfc6-bc3226706028",
+      "name": "Curriculum gaps",
+      "definition": "Missing content or sequencing problems in the curriculum that affect data teaching.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "name": "Feedback loops",
+      "definition": "How instructors give feedback on student work or gather feedback from students.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "4662531e-0fdc-5d29-87fe-559b9a19faa2",
+      "name": "Real-world relevance",
+      "definition": "Connections between course data work and practical, civic, or professional settings.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "name": "Motivation",
+      "definition": "Student interest, engagement, or drive to learn quantitative material.",
+      "definitionRevision": 0
+    },
+    {
+      "id": "cb1b1109-5fef-599b-887b-f262d05376f8",
+      "name": "Collaboration",
+      "definition": "Instructors working with colleagues or teaching assistants on course design or delivery.",
+      "definitionRevision": 0
+    }
+  ],
+  "changes": [
+    {
+      "id": "ea81142e-ee27-5abf-892c-88d827a87874",
+      "kind": "redefine",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "revision": 1,
+      "oldDefinition": "Ways instructors or students get around limits imposed by software, tools, or institutional policy.",
+      "newDefinition": "Ways instructors or students get around limitations of software or tools, such as missing features, size caps, or timeouts. Excludes ways of getting around institutional policy, which belong under Policy friction.",
+      "authorCoderID": "coder-a"
+    },
+    {
+      "id": "151baf84-987c-59a0-bae8-07a7ddc92907",
+      "kind": "redefine",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "revision": 1,
+      "oldDefinition": "Any mention of how students are graded or evaluated.",
+      "newDefinition": "Instructor decisions about the format and structure of graded assessments. Excludes routine grading logistics.",
+      "authorCoderID": "coder-a"
+    }
+  ],
+  "transcripts": [
+    {
+      "id": "703b49be-7106-5de6-a46a-c1e3c1e2cde1",
+      "title": "Interview 1",
+      "turns": [
+        {
+          "id": "aad4a1db-0d19-5ea5-b0ff-8a3ab109ac4a",
+          "index": 0,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Thanks for joining. To start, can you describe the course you teach that involves quantitative data?"
+        },
+        {
+          "id": "732b8713-1bba-5200-87ad-52d2b2991714",
+          "index": 1,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I teach an introductory research methods course for sociology majors, mostly second-years. About half the term is spent on survey data, so they are running crosstabs and simple regressions by week six. Most of them arrive having avoided math since high school, and you can see it on the first day. Some students literally tell me they chose sociology to get away from numbers."
+        },
+        {
+          "id": "97416cd0-febd-5c75-819b-4d68984312da",
+          "index": 2,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do students respond when they first encounter the statistics part of the course?"
+        },
+        {
+          "id": "28d18470-5726-5486-b328-68fe6cb59b27",
+          "index": 3,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "There is a lot of fear, honestly. I had one student who would freeze every time a p-value came up on the screen, and she told me later she nearly dropped the major over it. What helps is pairing them up so the nervous ones can talk through output with someone before they have to say anything to me. By the midterm the panic usually turns into something more like grudging curiosity."
+        },
+        {
+          "id": "42cdf9eb-88c7-5367-9c36-1598158d6ca1",
+          "index": 4,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What software do you use, and how has that worked out?"
+        },
+        {
+          "id": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+          "index": 5,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "We are officially an SPSS department because that is what the university licenses. The problem is the student license only runs on the lab machines, so anyone working from home is stuck. So I started exporting everything to CSV and showing them how to do the same analysis in a free spreadsheet program. It is clunkier, but at least they can practice at midnight when they actually do their homework."
+        },
+        {
+          "id": "e009b3df-0cd7-5cf8-88f4-977f0c94622a",
+          "index": 6,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Where do AI tools come into this, if at all?"
+        },
+        {
+          "id": "b96dfa23-fa64-5726-8762-09be36767eb3",
+          "index": 7,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "They came in whether I wanted them to or not. Last year I noticed students pasting regression output into a chatbot and asking it what the coefficients meant. Sometimes the explanation was perfectly good, and sometimes it confidently described a negative relationship as positive. So I do not trust it for interpretation, but I have stopped pretending they will not use it."
+        },
+        {
+          "id": "98388951-0d90-5227-890c-6e9dcbcb02b9",
+          "index": 8,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you handle that in your course policies?"
+        },
+        {
+          "id": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+          "index": 9,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "This is where it gets messy. The university policy says each instructor sets their own rules, but the academic integrity office still treats any AI use as suspicious unless it is documented. So I tell students to keep a short log of what they asked the tool and paste it at the end of the assignment. It is a bit of a hack, but it protects them if someone from [ORGANIZATION_1] ever asks questions."
+        },
+        {
+          "id": "562d6cf0-0eb2-5ca5-9caa-096e1fc1cbbe",
+          "index": 10,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Can you say more about data cleaning in your course?"
+        },
+        {
+          "id": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+          "index": 11,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Cleaning is where the semester goes to die. The survey data we use from [ORGANIZATION_2] has inconsistent missing value codes, so a 99 sometimes means refused and sometimes means an actual answer. Students spend more time recoding variables than they do interpreting anything. I think that is actually realistic, but it eats the time I wanted for theory."
+        },
+        {
+          "id": "a6f295fc-f8db-5808-b1b3-c3cf1e85fc8e",
+          "index": 12,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Have AI tools helped with cleaning at all?"
+        },
+        {
+          "id": "30ab90d5-f793-514b-8993-425f2ec54edd",
+          "index": 13,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "A little. I have shown them how to ask a chatbot for the syntax to recode a variable, and that part is usually fine. But I always make them check the frequency table before and after, because I have seen it silently drop cases. Trust but verify is basically the whole lesson."
+        },
+        {
+          "id": "a413c849-b18e-5ec4-acec-959d5078cd00",
+          "index": 14,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you assess whether students understand the material?"
+        },
+        {
+          "id": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+          "index": 15,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I moved away from timed exams two years ago. Now they do a short data memo where they pick a question, run the analysis, and explain it in plain language to an imagined city council member. The plain language part is the hardest for them, and it is also the part AI is worst at faking well. I can usually tell when the explanation does not match their own output."
+        },
+        {
+          "id": "c117995d-48fb-5bc5-904c-a9956187c0a6",
+          "index": 16,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What kind of support do you get from your institution for this?"
+        },
+        {
+          "id": "128d2bbc-f3eb-5ae2-bcd1-44686d4c2bc3",
+          "index": 17,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Not much, to be honest. There is a teaching center, but their AI workshops are aimed at writing courses and never mention data. I ended up building my own short guide and sharing it with [PERSON_1] and another colleague in the department."
+        },
+        {
+          "id": "857be45c-c07f-53a6-a4cf-5891880ceded",
+          "index": 18,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Do you think about ethics when students work with real data?"
+        },
+        {
+          "id": "28408d74-5b05-5022-bfe8-e83615e539bb",
+          "index": 19,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "More than I used to. We had a dataset with small counts in some rural tracts, and a student realized you could almost identify individual households. That turned into one of the best discussions of the term about who gets counted and who gets exposed. I also tell them not to upload any of the course data to an outside chatbot, because the data use agreement does not allow it."
+        },
+        {
+          "id": "fec74d37-ac01-58e9-946d-35395c979e5b",
+          "index": 20,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Is there anything else you want to add?"
+        },
+        {
+          "id": "914c8ee3-d465-56ae-aa10-caa842e79922",
+          "index": 21,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Just that the students are more capable than they think. If I can get them past the fear in the first three weeks, most of them end up enjoying it. I would like the university to treat this as a teaching problem and not only as a cheating problem."
+        }
+      ]
+    },
+    {
+      "id": "963ac2e8-7232-5d23-afbb-da70ca004b92",
+      "title": "Interview 2",
+      "turns": [
+        {
+          "id": "6806bc65-b2c9-5da6-bff0-5ac098321e79",
+          "index": 0,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Could you start by telling me about your teaching context?"
+        },
+        {
+          "id": "5f367381-de02-509d-a1b8-30ed4048ea97",
+          "index": 1,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I teach the second-semester biology lab at a community college, and every lab now has a data analysis component. Most of my students work at least twenty hours a week, so anything we do has to fit inside the lab period. Many of them have not taken statistics yet, which means I am teaching the t-test in the same breath as pipetting."
+        },
+        {
+          "id": "86913331-35f9-530d-8b25-6c21c36928ee",
+          "index": 2,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What tools do your students use for analysis?"
+        },
+        {
+          "id": "e2167fc0-3f48-545c-a336-fc077bd7ab8c",
+          "index": 3,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "We switched from Excel to R three years ago, mostly because I wanted the analyses to be repeatable. The first two weeks are rough, because they have never seen a command line and the error messages are written for programmers. Once they get a script working, though, they can rerun the whole analysis when they fix a typo in the data, and that is when it clicks."
+        },
+        {
+          "id": "786dbad7-e448-54e1-98c1-0f14e29967ec",
+          "index": 4,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What limits have you run into with the software or platforms?"
+        },
+        {
+          "id": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+          "index": 5,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "The learning management system caps uploads at ten megabytes, and our plate reader exports are bigger than that. So I split the files by plate and have students upload them in pieces, then a short script stitches them back together. The browser version of R that the college pays for also times out after an hour, so they save their workspace every twenty minutes like it is an old video game."
+        },
+        {
+          "id": "da38c885-1013-565b-8318-c324834e18a2",
+          "index": 6,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do students use AI tools in your labs?"
+        },
+        {
+          "id": "353b0bee-b46c-549f-91e1-943584d4dd22",
+          "index": 7,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Almost all of them use a chatbot to write R code at this point. The code usually runs, which is the dangerous part, because running is not the same as being right. I have seen it pick a paired test for independent samples, and the students had no reason to question it. So now part of the lab grade is a short paragraph defending why the test fits the design."
+        },
+        {
+          "id": "c04d7ba6-2eb6-5559-8f3d-5d04a2afc2e5",
+          "index": 8,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Do you trust these tools yourself?"
+        },
+        {
+          "id": "206f057e-4c02-5435-919e-441752b222e4",
+          "index": 9,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "For boilerplate, yes. I use it to draft plotting code all the time, and then I fix the axis labels and colors myself. For anything involving a statistical decision, I would rather the students struggle a bit and make the decision themselves."
+        },
+        {
+          "id": "770551a2-7220-5ed5-a596-7d5a8de57afd",
+          "index": 10,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Are there any college policies that affect how you teach this?"
+        },
+        {
+          "id": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+          "index": 11,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "The biggest one is that all quizzes have to go through the lockdown browser, and the lockdown browser blocks R entirely. So for any quiz that needs analysis, I give them the output as a screenshot and ask them to interpret it instead of producing it. It works, but it means I can never assess whether they can actually run the analysis under quiz conditions."
+        },
+        {
+          "id": "816337ea-9af7-54b4-ab5f-b4cf686e2471",
+          "index": 12,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you handle messy data in the lab?"
+        },
+        {
+          "id": "63bcf8d3-565d-5740-b33d-a4a501444035",
+          "index": 13,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Lab data is messy in a different way than survey data, because the mess is usually our own fault. Someone mislabels a tube, someone types 0.5 as 5, and suddenly the treatment group looks miraculous. I actually leave a few of those errors in the shared dataset on purpose so they learn to plot before they test. Spotting an impossible value on a boxplot teaches more than any lecture I could give."
+        },
+        {
+          "id": "004ab657-0b84-549d-b85b-564e14754960",
+          "index": 14,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do students work together on analysis?"
+        },
+        {
+          "id": "6b614041-c451-5965-8bbb-e62ae363db7c",
+          "index": 15,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Lab groups share one script, which forces conversations I could never schedule. The student who is good at R ends up teaching the others, and sometimes that student is the one who struggled most in lecture. I try to rotate who types so the same person is not always driving."
+        },
+        {
+          "id": "2f4c81d3-48ec-5b80-aff8-ee230fe5a5f3",
+          "index": 16,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you give feedback on their analyses?"
+        },
+        {
+          "id": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+          "index": 17,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I comment directly in their scripts, which is slow but very specific. Lately I have been letting them ask a chatbot to explain an error first and then bring me whatever it could not solve. That cut my office hour queue in half, though I worry some of them are now accepting explanations they do not understand."
+        },
+        {
+          "id": "6c08ee19-d635-5edd-aefe-77766e6f1c18",
+          "index": 18,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What about support from the college?"
+        },
+        {
+          "id": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+          "index": 19,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Our IT department is great about keeping the lab machines updated. But when I asked for a local install of R on the testing center computers, I was told it was a security risk and the request would need a committee review. I have been waiting three semesters. In the meantime I bring a box of old laptops from [ORGANIZATION_1] that I set up myself."
+        },
+        {
+          "id": "6ee5f910-755a-5d06-864a-cbadf99c7c37",
+          "index": 20,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you see the role of AI in your course going forward?"
+        },
+        {
+          "id": "c49cec5e-015b-56d5-991b-405a5858c96f",
+          "index": 21,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I think it will be like the calculator. Students will use it for the mechanical parts, and my job will shift toward teaching them when to be suspicious. That is honestly a more interesting job, but nobody has given us time to redesign the labs around it."
+        },
+        {
+          "id": "baf48ad8-6f36-546d-b1cd-e3b04a7826fc",
+          "index": 22,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Anything else you'd like to share?"
+        },
+        {
+          "id": "2225b121-4430-5c28-afb3-da81aa25bd66",
+          "index": 23,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Only that the students who were most afraid of data at the start often end up being the most careful analysts. Fear makes them check their work. I wish I could bottle that without the fear part."
+        }
+      ]
+    },
+    {
+      "id": "fa28ccc7-e6a4-5926-9c08-0393b9ffdbb0",
+      "title": "Interview 3",
+      "turns": [
+        {
+          "id": "8a2955e1-041e-5510-b514-953abe6b69bf",
+          "index": 0,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Can you describe your course and students?"
+        },
+        {
+          "id": "8bae0c75-9bcc-54c1-ab60-764865926d32",
+          "index": 1,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I teach a large introductory data course for public policy students, around two hundred people with six teaching assistants. Many of them want to work in government or nonprofits, so I lean heavily on real public datasets. The range of preparation is enormous; some have taken calculus and some have not taken math since tenth grade."
+        },
+        {
+          "id": "c158f305-f28f-55f4-8545-9b04b8152e87",
+          "index": 2,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What tools do you use?"
+        },
+        {
+          "id": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+          "index": 3,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "We use Python in hosted notebooks, which solves the installation problem but creates new ones. The hosted service limits memory, so the full census extract will not load. My workaround is to pre-sample the data down to a manageable size and be very upfront with students that the numbers are approximate. Some students find that frustrating, because they want the real number."
+        },
+        {
+          "id": "e0ac9142-43ba-513d-98fb-1dab297dcea1",
+          "index": 4,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What is your department's stance on AI tools?"
+        },
+        {
+          "id": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+          "index": 5,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Officially, the department banned generative AI in all introductory courses last fall. In practice that is unenforceable, and it puts the TAs in the position of guessing who used it. So in my section I allow AI for debugging code as long as students cite it, and I frame that as part of the debugging tool rather than as writing help. Technically that keeps me inside the rule, but I would not want to defend it in front of the curriculum committee."
+        },
+        {
+          "id": "312e12a6-7755-5ce2-a5e9-573171539741",
+          "index": 6,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do students feel about the statistics content?"
+        },
+        {
+          "id": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+          "index": 7,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "A lot of them are anxious, and the anxiety shows up as avoidance. They will not come to office hours until the night before the problem set is due. I started posting short anonymous polls where they can say what confuses them, and the responses are much more honest than anything they say in lecture. Seeing that forty other people are confused by standard errors seems to calm them down."
+        },
+        {
+          "id": "dc39d230-4912-5973-94e4-c7a36cfc57ec",
+          "index": 8,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Do you trust AI output for your own work?"
+        },
+        {
+          "id": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+          "index": 9,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I am cautious. When I tested a chatbot on our problem sets, it got the code right most of the time but explained confidence intervals incorrectly almost every time. That gap between correct code and wrong interpretation is exactly what I want students to notice."
+        },
+        {
+          "id": "95f38986-2341-5741-8c38-151fcac113d6",
+          "index": 10,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do you handle reproducibility?"
+        },
+        {
+          "id": "09ae74ed-d5c2-59e1-99bc-f43649808d13",
+          "index": 11,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Every problem set has to run from top to bottom in a fresh notebook, or it does not get graded. That one rule catches more problems than anything else, including students who pasted in AI code they never ran. It also annoys the students enormously for the first month."
+        },
+        {
+          "id": "b1051879-f987-586d-b3eb-5bf26512d28d",
+          "index": 12,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "What does data cleaning look like in your course?"
+        },
+        {
+          "id": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+          "index": 13,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "We spend a full week on cleaning, and I tell them it is the most realistic week of the course. Public data from [ORGANIZATION_2] comes with footnotes, merged cells, and suppressed values marked with asterisks. The notebook cannot read the original spreadsheet format directly, so we convert it by hand first, which takes a whole lab session. Students are always surprised that the cleaning code is longer than the analysis code."
+        },
+        {
+          "id": "a1edd9e9-c7a8-5e04-ae40-bb59bc0cdb4e",
+          "index": 14,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "How do your TAs fit into this?"
+        },
+        {
+          "id": "39c81d81-f439-5933-ba4f-13d470f32868",
+          "index": 15,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "The TAs are the real teachers in a course this size. We meet weekly to go over common mistakes, and they flag patterns I would never see from the lectern. When the department ban came down, the TAs were the ones who had to answer student questions about it, and they were not given any guidance. I wrote a one-page FAQ for them myself so they would at least be consistent."
+        },
+        {
+          "id": "574588c2-14d7-5d4c-abf7-7c691ceecae1",
+          "index": 16,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Have you changed how you assess students?"
+        },
+        {
+          "id": "e84a5a07-808e-5dbd-ac32-dbe60095d709",
+          "index": 17,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "Yes, I added short oral check-ins where a student walks a TA through their own notebook for five minutes. It is impossible to fake understanding of code you did not write when someone asks why you dropped those rows. The check-ins take a lot of TA time, but the department has agreed to count them toward their hours."
+        },
+        {
+          "id": "aa3c0199-bf80-532b-a782-dd1f38c3bc7e",
+          "index": 18,
+          "speakerRole": "interviewer",
+          "speakerLabel": "Interviewer",
+          "text": "Is there anything we haven't covered?"
+        },
+        {
+          "id": "4e67d0f1-fe61-5952-82a3-08783360290d",
+          "index": 19,
+          "speakerRole": "interviewee",
+          "speakerLabel": "Participant 1",
+          "text": "I think about data ethics a lot more since we started using neighborhood level data from [PLACE_1]. A student once pointed out that our eviction dataset was a list of real families having the worst month of their lives. We now spend part of the first week talking about what it means to analyze people who never agreed to be studied. That conversation did more for their motivation than any tool ever has."
+        }
+      ]
+    }
+  ],
+  "codings": [
+    {
+      "id": "79f584df-76b8-5a6e-84d2-0323f0fc5716",
+      "turnID": "732b8713-1bba-5200-87ad-52d2b2991714",
+      "codeID": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "coderID": "coder-a",
+      "startOffset": 202,
+      "endOffset": 297,
+      "seenRevision": 0
+    },
+    {
+      "id": "c82f5bfd-c943-5a0b-8645-c59942da89a4",
+      "turnID": "732b8713-1bba-5200-87ad-52d2b2991714",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-b",
+      "startOffset": 202,
+      "endOffset": 297,
+      "seenRevision": 0
+    },
+    {
+      "id": "3a3cef1a-1267-5b35-8479-f40bb0ccbcd8",
+      "turnID": "28d18470-5726-5486-b328-68fe6cb59b27",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 33,
+      "seenRevision": 0
+    },
+    {
+      "id": "871d1412-8e03-5dab-9f1f-1c2eeec6c468",
+      "turnID": "28d18470-5726-5486-b328-68fe6cb59b27",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-b",
+      "startOffset": 34,
+      "endOffset": 172,
+      "seenRevision": 0
+    },
+    {
+      "id": "c036f885-aed0-5fb4-a6dd-a5ce91a7e55c",
+      "turnID": "28d18470-5726-5486-b328-68fe6cb59b27",
+      "codeID": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "coderID": "coder-a",
+      "startOffset": 173,
+      "endOffset": 299,
+      "seenRevision": 0
+    },
+    {
+      "id": "32bc0caa-aa0b-5ef7-87af-13b571ce2b38",
+      "turnID": "28d18470-5726-5486-b328-68fe6cb59b27",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-a",
+      "startOffset": 300,
+      "endOffset": 383,
+      "seenRevision": 0
+    },
+    {
+      "id": "9d7fb958-31a4-5f2a-8723-9d2d21a2d0ef",
+      "turnID": "28d18470-5726-5486-b328-68fe6cb59b27",
+      "codeID": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "coderID": "coder-b",
+      "startOffset": 34,
+      "endOffset": 299,
+      "seenRevision": 0
+    },
+    {
+      "id": "de64ca54-fd28-531c-b973-8fcd447e8ca4",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 82,
+      "seenRevision": 0
+    },
+    {
+      "id": "dee116d4-6ca8-5b5a-8892-f67fd31047bf",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 83,
+      "endOffset": 186,
+      "seenRevision": 0
+    },
+    {
+      "id": "77a2a1cb-f41d-56fe-8c83-bb664e2f992c",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 187,
+      "endOffset": 303,
+      "seenRevision": 0
+    },
+    {
+      "id": "834ee042-6389-5714-9154-28f30e5d9975",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-b",
+      "startOffset": 187,
+      "endOffset": 303,
+      "seenRevision": 0
+    },
+    {
+      "id": "7c675cd1-f756-59ba-bd6d-e2880d71eaee",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 304,
+      "endOffset": 400,
+      "seenRevision": 0
+    },
+    {
+      "id": "514523ed-da15-5c87-9ad6-23211ac0ee8b",
+      "turnID": "cf87dc6a-08b2-5ec7-a810-042ada7788ea",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 83,
+      "endOffset": 303,
+      "seenRevision": 0
+    },
+    {
+      "id": "8264c93d-d25d-5019-bdb2-36042b1b5e6c",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 46,
+      "endOffset": 158,
+      "seenRevision": 0
+    },
+    {
+      "id": "2ee67070-92d5-5555-817a-88fc74d6e543",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 159,
+      "endOffset": 280,
+      "seenRevision": 0
+    },
+    {
+      "id": "a54af692-d93d-51f9-80c4-a55690a2ea3f",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-a",
+      "startOffset": 159,
+      "endOffset": 280,
+      "seenRevision": 0
+    },
+    {
+      "id": "26fc383a-086e-5c63-b7c3-f4fea43cb25e",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-b",
+      "startOffset": 159,
+      "endOffset": 280,
+      "seenRevision": 0
+    },
+    {
+      "id": "eccabeb3-1da6-589e-bc09-fc2cbfce8824",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 281,
+      "endOffset": 373,
+      "seenRevision": 0
+    },
+    {
+      "id": "9cf1a7e6-a75f-5534-b550-34e60e23904f",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-b",
+      "startOffset": 281,
+      "endOffset": 373,
+      "seenRevision": 0
+    },
+    {
+      "id": "5c2ef2f0-c8b8-54eb-a1d2-22d887a0396f",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 29,
+      "endOffset": 190,
+      "seenRevision": 0
+    },
+    {
+      "id": "dd0cbf51-31f3-58a5-a7e5-f6ac51b0c3b2",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 29,
+      "endOffset": 190,
+      "seenRevision": 0
+    },
+    {
+      "id": "11aa9d13-4613-551e-8385-0655a6340611",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 191,
+      "endOffset": 300,
+      "seenRevision": 0
+    },
+    {
+      "id": "3f4891a0-a337-5ba7-a631-088ee625fe8e",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 301,
+      "endOffset": 398,
+      "seenRevision": 0
+    },
+    {
+      "id": "1081a278-ce1f-5f57-bfbe-57d4e1068793",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 29,
+      "endOffset": 300,
+      "seenRevision": 0
+    },
+    {
+      "id": "e6f90445-6e90-552b-87e5-e35386c66062",
+      "turnID": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 43,
+      "seenRevision": 0
+    },
+    {
+      "id": "ec61413d-77ce-528e-ba02-e096db9b81a1",
+      "turnID": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 44,
+      "endOffset": 196,
+      "seenRevision": 0
+    },
+    {
+      "id": "fe500992-3694-5de7-9b7e-5ab03198ad3b",
+      "turnID": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 197,
+      "endOffset": 276,
+      "seenRevision": 0
+    },
+    {
+      "id": "830f149b-2f63-5dd4-8bcd-46801b62b8df",
+      "turnID": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-b",
+      "startOffset": 197,
+      "endOffset": 276,
+      "seenRevision": 0
+    },
+    {
+      "id": "1540fb56-e4eb-54cd-a697-5fec977289c1",
+      "turnID": "65b4531d-6698-5ce9-9d4f-1c312611be52",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-a",
+      "startOffset": 277,
+      "endOffset": 354,
+      "seenRevision": 0
+    },
+    {
+      "id": "5f0b50cd-66ca-54ef-908f-e3fa29301614",
+      "turnID": "30ab90d5-f793-514b-8993-425f2ec54edd",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 10,
+      "endOffset": 116,
+      "seenRevision": 0
+    },
+    {
+      "id": "4a061428-d370-5488-9bdd-a0847951fdaa",
+      "turnID": "30ab90d5-f793-514b-8993-425f2ec54edd",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 117,
+      "endOffset": 227,
+      "seenRevision": 0
+    },
+    {
+      "id": "13d620a4-ec02-5432-8c3f-15d0cbdadc15",
+      "turnID": "30ab90d5-f793-514b-8993-425f2ec54edd",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-b",
+      "startOffset": 117,
+      "endOffset": 227,
+      "seenRevision": 0
+    },
+    {
+      "id": "ce5c0d59-34d0-5f2a-90dd-ab5913a8cae0",
+      "turnID": "30ab90d5-f793-514b-8993-425f2ec54edd",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 228,
+      "endOffset": 275,
+      "seenRevision": 0
+    },
+    {
+      "id": "8025b75f-88e0-5fe9-b6fb-a4dbcc3d2c14",
+      "turnID": "30ab90d5-f793-514b-8993-425f2ec54edd",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-a",
+      "startOffset": 228,
+      "endOffset": 275,
+      "seenRevision": 0
+    },
+    {
+      "id": "2df51b3b-b29e-5ab3-8174-fe6e7311acfe",
+      "turnID": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 44,
+      "seenRevision": 1
+    },
+    {
+      "id": "baa14a41-64dd-5bae-9198-db0c8938170e",
+      "turnID": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 45,
+      "endOffset": 189,
+      "seenRevision": 1
+    },
+    {
+      "id": "d4e54fc1-921d-56c7-b677-01c40208e6fb",
+      "turnID": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+      "codeID": "4662531e-0fdc-5d29-87fe-559b9a19faa2",
+      "coderID": "coder-b",
+      "startOffset": 45,
+      "endOffset": 189,
+      "seenRevision": 0
+    },
+    {
+      "id": "cd7cdca3-4793-5bd4-88ea-812aff1e4aa1",
+      "turnID": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-b",
+      "startOffset": 190,
+      "endOffset": 290,
+      "seenRevision": 0
+    },
+    {
+      "id": "51078b4a-e13e-5cd7-a150-5af8d9d854d2",
+      "turnID": "3b524936-0f7d-5e89-b8f3-29e900c34a9a",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 291,
+      "endOffset": 363,
+      "seenRevision": 1
+    },
+    {
+      "id": "75099103-91d0-5190-a41c-a4b247eb4eaf",
+      "turnID": "128d2bbc-f3eb-5ae2-bcd1-44686d4c2bc3",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-a",
+      "startOffset": 24,
+      "endOffset": 127,
+      "seenRevision": 0
+    },
+    {
+      "id": "fa7f92dd-889c-5d36-89a9-91c6852875cf",
+      "turnID": "128d2bbc-f3eb-5ae2-bcd1-44686d4c2bc3",
+      "codeID": "ad7d9861-a1e2-5d6a-bfc6-bc3226706028",
+      "coderID": "coder-b",
+      "startOffset": 24,
+      "endOffset": 127,
+      "seenRevision": 0
+    },
+    {
+      "id": "8cc5f1dc-1cfd-5bb1-a085-e5ca035e4154",
+      "turnID": "128d2bbc-f3eb-5ae2-bcd1-44686d4c2bc3",
+      "codeID": "cb1b1109-5fef-599b-887b-f262d05376f8",
+      "coderID": "coder-a",
+      "startOffset": 128,
+      "endOffset": 238,
+      "seenRevision": 0
+    },
+    {
+      "id": "0caa757d-bd48-56a3-a5ea-7333b133f504",
+      "turnID": "128d2bbc-f3eb-5ae2-bcd1-44686d4c2bc3",
+      "codeID": "cb1b1109-5fef-599b-887b-f262d05376f8",
+      "coderID": "coder-b",
+      "startOffset": 128,
+      "endOffset": 238,
+      "seenRevision": 0
+    },
+    {
+      "id": "4153f88e-2866-5886-a12c-ac5eea44f1bd",
+      "turnID": "28408d74-5b05-5022-bfe8-e83615e539bb",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-a",
+      "startOffset": 21,
+      "endOffset": 149,
+      "seenRevision": 0
+    },
+    {
+      "id": "2ab50240-b0f5-51df-acbb-61321e5a3fb5",
+      "turnID": "28408d74-5b05-5022-bfe8-e83615e539bb",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-a",
+      "startOffset": 150,
+      "endOffset": 251,
+      "seenRevision": 0
+    },
+    {
+      "id": "1a872a97-7d9e-5b54-940d-a05c9f6e5e37",
+      "turnID": "28408d74-5b05-5022-bfe8-e83615e539bb",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-a",
+      "startOffset": 252,
+      "endOffset": 378,
+      "seenRevision": 0
+    },
+    {
+      "id": "d18fdd60-8df0-5ece-a21f-85bda512c6fd",
+      "turnID": "28408d74-5b05-5022-bfe8-e83615e539bb",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 252,
+      "endOffset": 378,
+      "seenRevision": 0
+    },
+    {
+      "id": "8e3580a1-b06c-5a94-9520-7a7f24d1fa12",
+      "turnID": "914c8ee3-d465-56ae-aa10-caa842e79922",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 56,
+      "seenRevision": 0
+    },
+    {
+      "id": "495d3a35-d80b-5009-a27c-0654a19542a9",
+      "turnID": "914c8ee3-d465-56ae-aa10-caa842e79922",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-b",
+      "startOffset": 57,
+      "endOffset": 147,
+      "seenRevision": 0
+    },
+    {
+      "id": "e2ae19cf-6380-5310-acbb-cfbd3f4671bb",
+      "turnID": "914c8ee3-d465-56ae-aa10-caa842e79922",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 148,
+      "endOffset": 247,
+      "seenRevision": 0
+    },
+    {
+      "id": "a86b99dd-90ee-55b9-ba57-532e7cb56028",
+      "turnID": "914c8ee3-d465-56ae-aa10-caa842e79922",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-b",
+      "startOffset": 148,
+      "endOffset": 247,
+      "seenRevision": 0
+    },
+    {
+      "id": "b6b4cae2-07d3-58f8-a6b2-a569fd39decd",
+      "turnID": "914c8ee3-d465-56ae-aa10-caa842e79922",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-a",
+      "startOffset": 115,
+      "endOffset": 146,
+      "seenRevision": 0
+    },
+    {
+      "id": "98d26f04-0d42-5219-9f59-135327821a31",
+      "turnID": "5f367381-de02-509d-a1b8-30ed4048ea97",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-a",
+      "startOffset": 113,
+      "endOffset": 219,
+      "seenRevision": 0
+    },
+    {
+      "id": "711cd0fd-a68d-5a73-9558-7b7c1b8188bc",
+      "turnID": "5f367381-de02-509d-a1b8-30ed4048ea97",
+      "codeID": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "coderID": "coder-a",
+      "startOffset": 220,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "1ecf6bfb-5114-5a43-a3ee-48c31a83616a",
+      "turnID": "5f367381-de02-509d-a1b8-30ed4048ea97",
+      "codeID": "ad7d9861-a1e2-5d6a-bfc6-bc3226706028",
+      "coderID": "coder-b",
+      "startOffset": 220,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "deb68938-eeaf-573b-822a-c999622aeccf",
+      "turnID": "e2167fc0-3f48-545c-a336-fc077bd7ab8c",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 99,
+      "seenRevision": 0
+    },
+    {
+      "id": "c424f403-af62-5eeb-b5cc-ac90656390e4",
+      "turnID": "e2167fc0-3f48-545c-a336-fc077bd7ab8c",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 99,
+      "seenRevision": 0
+    },
+    {
+      "id": "eb26bf44-100c-5b32-af16-2095328351da",
+      "turnID": "e2167fc0-3f48-545c-a336-fc077bd7ab8c",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 100,
+      "endOffset": 226,
+      "seenRevision": 0
+    },
+    {
+      "id": "a90a3757-cae0-500a-a58c-e194d69583a4",
+      "turnID": "e2167fc0-3f48-545c-a336-fc077bd7ab8c",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-b",
+      "startOffset": 227,
+      "endOffset": 362,
+      "seenRevision": 0
+    },
+    {
+      "id": "3561b297-0f71-54bb-b3af-b35b176cc5ae",
+      "turnID": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 112,
+      "seenRevision": 0
+    },
+    {
+      "id": "b683b7b6-ff3b-5a31-8aea-0e686a5c1a46",
+      "turnID": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 113,
+      "endOffset": 232,
+      "seenRevision": 0
+    },
+    {
+      "id": "d883bfee-5583-538a-a943-1c9dbd56054f",
+      "turnID": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-b",
+      "startOffset": 113,
+      "endOffset": 232,
+      "seenRevision": 0
+    },
+    {
+      "id": "65950080-0bfb-57e8-91ff-3cf19547e2e8",
+      "turnID": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 233,
+      "endOffset": 393,
+      "seenRevision": 0
+    },
+    {
+      "id": "2ae6bf09-f8bf-5f31-989f-e8e4d032ea4c",
+      "turnID": "dd832571-bf6a-5f5e-a414-44195bab10bd",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-b",
+      "startOffset": 184,
+      "endOffset": 231,
+      "seenRevision": 0
+    },
+    {
+      "id": "af31160a-0637-56e4-a9c3-f4efe1569d59",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 63,
+      "seenRevision": 0
+    },
+    {
+      "id": "7d60fd53-2deb-573c-b27d-177671ec10ec",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 64,
+      "endOffset": 163,
+      "seenRevision": 0
+    },
+    {
+      "id": "cea167fc-4531-5ee7-b065-973fe87c6514",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-a",
+      "startOffset": 64,
+      "endOffset": 163,
+      "seenRevision": 0
+    },
+    {
+      "id": "b02243cf-7220-5a78-8b5a-e96096946d16",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-b",
+      "startOffset": 64,
+      "endOffset": 163,
+      "seenRevision": 0
+    },
+    {
+      "id": "c6b45616-cf02-5a02-b33a-5a6b7ae3c55c",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 164,
+      "endOffset": 269,
+      "seenRevision": 0
+    },
+    {
+      "id": "ff20ce40-9890-5413-b17a-8697caca53ab",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "coderID": "coder-b",
+      "startOffset": 164,
+      "endOffset": 269,
+      "seenRevision": 0
+    },
+    {
+      "id": "9bc59834-73cb-59f1-87a7-98a97777117d",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 270,
+      "endOffset": 359,
+      "seenRevision": 1
+    },
+    {
+      "id": "6f590167-8a0f-5fe9-8279-e6241bf8edeb",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-b",
+      "startOffset": 270,
+      "endOffset": 359,
+      "seenRevision": 1
+    },
+    {
+      "id": "a2262891-d922-5172-8833-085e172682c9",
+      "turnID": "206f057e-4c02-5435-919e-441752b222e4",
+      "codeID": "82ac3ab9-05df-596e-a599-9083e1994f89",
+      "coderID": "coder-a",
+      "startOffset": 22,
+      "endOffset": 117,
+      "seenRevision": 0
+    },
+    {
+      "id": "45b55ed5-1b5b-5739-b066-dbfec6d5f3a2",
+      "turnID": "206f057e-4c02-5435-919e-441752b222e4",
+      "codeID": "82ac3ab9-05df-596e-a599-9083e1994f89",
+      "coderID": "coder-b",
+      "startOffset": 22,
+      "endOffset": 117,
+      "seenRevision": 0
+    },
+    {
+      "id": "f538dd5f-1d7f-543f-b1fc-32461203e61d",
+      "turnID": "206f057e-4c02-5435-919e-441752b222e4",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 118,
+      "endOffset": 241,
+      "seenRevision": 0
+    },
+    {
+      "id": "06404579-9552-5165-9fbf-3a275f3c047b",
+      "turnID": "206f057e-4c02-5435-919e-441752b222e4",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-b",
+      "startOffset": 118,
+      "endOffset": 241,
+      "seenRevision": 0
+    },
+    {
+      "id": "c8bbe7ca-d41c-5a17-8723-3ca5deb78600",
+      "turnID": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 120,
+      "seenRevision": 0
+    },
+    {
+      "id": "e62bde0f-1d91-5515-b235-79e7373965e2",
+      "turnID": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 121,
+      "endOffset": 250,
+      "seenRevision": 0
+    },
+    {
+      "id": "cf9aea1d-37bc-5def-8b58-dda683307528",
+      "turnID": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-b",
+      "startOffset": 121,
+      "endOffset": 250,
+      "seenRevision": 1
+    },
+    {
+      "id": "e7dcafcb-687b-55b9-a3c1-37339c39592b",
+      "turnID": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 251,
+      "endOffset": 358,
+      "seenRevision": 1
+    },
+    {
+      "id": "aed813bf-6a95-53f2-a161-54643dabd027",
+      "turnID": "776963c4-4ed7-5d45-9444-2ab6a4d7d042",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 121,
+      "endOffset": 358,
+      "seenRevision": 0
+    },
+    {
+      "id": "0ac5ddaa-6f15-5323-91f5-beb7df4256d3",
+      "turnID": "63bcf8d3-565d-5740-b33d-a4a501444035",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 97,
+      "seenRevision": 0
+    },
+    {
+      "id": "1d41e465-4b6d-5d82-8902-c04ceccb6f22",
+      "turnID": "63bcf8d3-565d-5740-b33d-a4a501444035",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 98,
+      "endOffset": 198,
+      "seenRevision": 0
+    },
+    {
+      "id": "1328e483-db87-5697-8fab-ed04561c75b0",
+      "turnID": "63bcf8d3-565d-5740-b33d-a4a501444035",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 199,
+      "endOffset": 310,
+      "seenRevision": 0
+    },
+    {
+      "id": "06cec1b8-cf5d-5d2b-9baf-0164d36da894",
+      "turnID": "63bcf8d3-565d-5740-b33d-a4a501444035",
+      "codeID": "82ac3ab9-05df-596e-a599-9083e1994f89",
+      "coderID": "coder-b",
+      "startOffset": 199,
+      "endOffset": 310,
+      "seenRevision": 0
+    },
+    {
+      "id": "1a04b17f-a6f9-5d9c-995f-fdfd445b70d2",
+      "turnID": "63bcf8d3-565d-5740-b33d-a4a501444035",
+      "codeID": "82ac3ab9-05df-596e-a599-9083e1994f89",
+      "coderID": "coder-a",
+      "startOffset": 311,
+      "endOffset": 396,
+      "seenRevision": 0
+    },
+    {
+      "id": "e8a6c46e-37b7-5d5b-9249-586874eb6f9f",
+      "turnID": "6b614041-c451-5965-8bbb-e62ae363db7c",
+      "codeID": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 79,
+      "seenRevision": 0
+    },
+    {
+      "id": "af8c9f01-be9f-573e-8f8a-af062cc9c10e",
+      "turnID": "6b614041-c451-5965-8bbb-e62ae363db7c",
+      "codeID": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "coderID": "coder-a",
+      "startOffset": 80,
+      "endOffset": 206,
+      "seenRevision": 0
+    },
+    {
+      "id": "6ddabd09-195d-51b5-89c9-452b7efb0750",
+      "turnID": "6b614041-c451-5965-8bbb-e62ae363db7c",
+      "codeID": "ada7f505-2168-59d5-9ae9-773af9c55aff",
+      "coderID": "coder-b",
+      "startOffset": 207,
+      "endOffset": 274,
+      "seenRevision": 0
+    },
+    {
+      "id": "4b18ea14-23d0-5d60-b835-69fecf725530",
+      "turnID": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+      "codeID": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 69,
+      "seenRevision": 0
+    },
+    {
+      "id": "1a804877-f67c-5612-8680-21e4831ae0ef",
+      "turnID": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+      "codeID": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "coderID": "coder-a",
+      "startOffset": 70,
+      "endOffset": 188,
+      "seenRevision": 0
+    },
+    {
+      "id": "debcaea3-4330-5ef6-bade-bd1505944a75",
+      "turnID": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-a",
+      "startOffset": 189,
+      "endOffset": 310,
+      "seenRevision": 0
+    },
+    {
+      "id": "3db3a61e-35a1-5577-8449-89ffd8f7d052",
+      "turnID": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-b",
+      "startOffset": 189,
+      "endOffset": 310,
+      "seenRevision": 0
+    },
+    {
+      "id": "46d940b4-e800-54c1-8e97-a61134a55af5",
+      "turnID": "0bfea90c-676f-55d2-b1c5-54d17bc6c842",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 235,
+      "endOffset": 309,
+      "seenRevision": 0
+    },
+    {
+      "id": "3edc4871-dcea-5fe1-8673-e1473b1a7616",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 66,
+      "seenRevision": 0
+    },
+    {
+      "id": "0958d49d-289a-515c-8bc5-4bfb99c8dff6",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 67,
+      "endOffset": 222,
+      "seenRevision": 0
+    },
+    {
+      "id": "6089d4e0-d0ae-55c4-b98e-bc650628789e",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-b",
+      "startOffset": 67,
+      "endOffset": 222,
+      "seenRevision": 0
+    },
+    {
+      "id": "77bb0b09-7697-5745-9e83-16eb565d73b0",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 260,
+      "endOffset": 348,
+      "seenRevision": 0
+    },
+    {
+      "id": "a33b668a-e1f1-5a58-8061-4931768ce60b",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-b",
+      "startOffset": 260,
+      "endOffset": 348,
+      "seenRevision": 0
+    },
+    {
+      "id": "eb6a4d3e-99c3-5649-a884-e5e206adfdf4",
+      "turnID": "c49cec5e-015b-56d5-991b-405a5858c96f",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 40,
+      "endOffset": 152,
+      "seenRevision": 0
+    },
+    {
+      "id": "82df0e28-45b6-5d36-b240-340bbe1cd390",
+      "turnID": "c49cec5e-015b-56d5-991b-405a5858c96f",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-b",
+      "startOffset": 40,
+      "endOffset": 152,
+      "seenRevision": 0
+    },
+    {
+      "id": "95414dc4-c712-5884-8be8-85f7c0f947b7",
+      "turnID": "c49cec5e-015b-56d5-991b-405a5858c96f",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-a",
+      "startOffset": 153,
+      "endOffset": 254,
+      "seenRevision": 0
+    },
+    {
+      "id": "b03f2562-7def-5491-9e9f-3a8f1f00dce3",
+      "turnID": "2225b121-4430-5c28-afb3-da81aa25bd66",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 110,
+      "seenRevision": 0
+    },
+    {
+      "id": "c8adece4-98ae-5638-9e7f-c72e3b275a03",
+      "turnID": "2225b121-4430-5c28-afb3-da81aa25bd66",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 110,
+      "seenRevision": 0
+    },
+    {
+      "id": "6d826e89-5549-534a-aea8-697f2df1d047",
+      "turnID": "8bae0c75-9bcc-54c1-ab60-764865926d32",
+      "codeID": "4662531e-0fdc-5d29-87fe-559b9a19faa2",
+      "coderID": "coder-a",
+      "startOffset": 125,
+      "endOffset": 222,
+      "seenRevision": 0
+    },
+    {
+      "id": "46848411-4423-5a51-b308-74256f98fa22",
+      "turnID": "8bae0c75-9bcc-54c1-ab60-764865926d32",
+      "codeID": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "coderID": "coder-a",
+      "startOffset": 223,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "7c571a1f-2c6b-5d4f-84bd-158df338c672",
+      "turnID": "8bae0c75-9bcc-54c1-ab60-764865926d32",
+      "codeID": "3a49109d-146d-5f06-9df5-58b5e5ba5191",
+      "coderID": "coder-b",
+      "startOffset": 223,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "966dba35-5d4a-52e2-b12b-5a5ee9ded5aa",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 94,
+      "seenRevision": 0
+    },
+    {
+      "id": "3e94d460-ce04-51d2-9e63-e17ca55360ff",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "ddf832cb-cb4f-5d02-8cd3-e547a0fde585",
+      "coderID": "coder-a",
+      "startOffset": 95,
+      "endOffset": 170,
+      "seenRevision": 0
+    },
+    {
+      "id": "7c748627-2ba1-5436-9449-d31860cb8aa2",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 171,
+      "endOffset": 304,
+      "seenRevision": 0
+    },
+    {
+      "id": "253422e4-47b9-5a5d-81fb-6e5cefbe836c",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-b",
+      "startOffset": 171,
+      "endOffset": 304,
+      "seenRevision": 0
+    },
+    {
+      "id": "4f4a1aaf-4295-53ad-80d6-5779854efc80",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "4662531e-0fdc-5d29-87fe-559b9a19faa2",
+      "coderID": "coder-a",
+      "startOffset": 305,
+      "endOffset": 376,
+      "seenRevision": 0
+    },
+    {
+      "id": "4aaa6ef7-e30c-5fe3-833e-257045070370",
+      "turnID": "0086ee3a-9893-5047-b566-34a759f9e1fd",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-b",
+      "startOffset": 241,
+      "endOffset": 303,
+      "seenRevision": 0
+    },
+    {
+      "id": "ca91bb09-57f4-5787-8bad-787ad39d6ed0",
+      "turnID": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 86,
+      "seenRevision": 0
+    },
+    {
+      "id": "b1e9d6a2-d989-56b4-b60e-177eb8fb600b",
+      "turnID": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 87,
+      "endOffset": 182,
+      "seenRevision": 0
+    },
+    {
+      "id": "a71bbc4a-e033-59a8-be0a-38a73d961a07",
+      "turnID": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 183,
+      "endOffset": 334,
+      "seenRevision": 0
+    },
+    {
+      "id": "36d1a80f-b07a-5955-9abd-842cbd766d95",
+      "turnID": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-b",
+      "startOffset": 183,
+      "endOffset": 334,
+      "seenRevision": 0
+    },
+    {
+      "id": "225aabb7-1264-58c9-95d4-e6d82c016399",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 65,
+      "seenRevision": 0
+    },
+    {
+      "id": "550dabb1-9394-5996-9ce3-74ca3a537095",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 66,
+      "endOffset": 147,
+      "seenRevision": 0
+    },
+    {
+      "id": "71deb11f-10d3-5351-b6d3-3942b569c9e8",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-b",
+      "startOffset": 66,
+      "endOffset": 147,
+      "seenRevision": 0
+    },
+    {
+      "id": "85db00ed-5ba9-5d3a-894d-359f4bf2e87c",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "coderID": "coder-a",
+      "startOffset": 148,
+      "endOffset": 300,
+      "seenRevision": 0
+    },
+    {
+      "id": "9b23fa51-2199-5ea4-9e8d-f0d643176f4a",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "coderID": "coder-b",
+      "startOffset": 148,
+      "endOffset": 300,
+      "seenRevision": 0
+    },
+    {
+      "id": "8055d5d8-4acf-57f7-a97c-b37a06ace936",
+      "turnID": "fdeb576e-2657-5ccf-8845-0f0350b08b1c",
+      "codeID": "73821c3e-0e06-5598-8a0c-c6dbac83e348",
+      "coderID": "coder-a",
+      "startOffset": 301,
+      "endOffset": 388,
+      "seenRevision": 0
+    },
+    {
+      "id": "dfeb7905-cd7b-5291-8235-e65061dfc91e",
+      "turnID": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 14,
+      "seenRevision": 0
+    },
+    {
+      "id": "433a994a-c0a6-5fa7-b014-8de93bb3a4a0",
+      "turnID": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 15,
+      "endOffset": 164,
+      "seenRevision": 0
+    },
+    {
+      "id": "1664d712-ad40-5f07-a75f-b31644acbb08",
+      "turnID": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+      "codeID": "b4502eca-391f-5d2a-9266-1afe3e46eccb",
+      "coderID": "coder-a",
+      "startOffset": 15,
+      "endOffset": 164,
+      "seenRevision": 0
+    },
+    {
+      "id": "79729187-0391-5e5d-9fee-42993f28d2c0",
+      "turnID": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-b",
+      "startOffset": 15,
+      "endOffset": 164,
+      "seenRevision": 0
+    },
+    {
+      "id": "92b85b0e-1190-5d17-baae-e1ba00ec5fae",
+      "turnID": "ed7712e7-255c-5c87-b4e4-e3e1f6bf1048",
+      "codeID": "12e92c03-8a2f-54eb-bc8a-6a3f9b59b5ef",
+      "coderID": "coder-a",
+      "startOffset": 165,
+      "endOffset": 262,
+      "seenRevision": 0
+    },
+    {
+      "id": "bcecf44b-519e-5030-a500-17c7c53c87f7",
+      "turnID": "09ae74ed-d5c2-59e1-99bc-f43649808d13",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 95,
+      "seenRevision": 0
+    },
+    {
+      "id": "a16a2f92-e73c-59b5-85df-5311ef243d05",
+      "turnID": "09ae74ed-d5c2-59e1-99bc-f43649808d13",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 95,
+      "seenRevision": 1
+    },
+    {
+      "id": "1401095f-d732-5de1-a252-51113d88c2c7",
+      "turnID": "09ae74ed-d5c2-59e1-99bc-f43649808d13",
+      "codeID": "6c19e734-b83f-5773-987f-4ed823be25f5",
+      "coderID": "coder-a",
+      "startOffset": 96,
+      "endOffset": 208,
+      "seenRevision": 0
+    },
+    {
+      "id": "86764baf-38c6-5e27-a74c-b73919e688aa",
+      "turnID": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 94,
+      "seenRevision": 0
+    },
+    {
+      "id": "6bcfe22d-6b07-5f0d-a6fb-102f63c0912f",
+      "turnID": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+      "codeID": "4662531e-0fdc-5d29-87fe-559b9a19faa2",
+      "coderID": "coder-b",
+      "startOffset": 0,
+      "endOffset": 94,
+      "seenRevision": 0
+    },
+    {
+      "id": "6e38a226-d24d-5cf5-90c9-d006ce24470f",
+      "turnID": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-b",
+      "startOffset": 95,
+      "endOffset": 209,
+      "seenRevision": 0
+    },
+    {
+      "id": "ee10c74b-9bd6-5682-8459-e7ce2d33bd16",
+      "turnID": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 210,
+      "endOffset": 341,
+      "seenRevision": 0
+    },
+    {
+      "id": "baa2c3c1-bb9e-51a7-a359-edefb0b4fe02",
+      "turnID": "10e4ac60-49b6-58ab-af50-348230b0e77d",
+      "codeID": "c14c676e-8cb5-527a-bd3c-06c3e53f3c42",
+      "coderID": "coder-b",
+      "startOffset": 210,
+      "endOffset": 341,
+      "seenRevision": 0
+    },
+    {
+      "id": "4de2b183-ad9e-5b33-a03b-e036818eec81",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "cb1b1109-5fef-599b-887b-f262d05376f8",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 52,
+      "seenRevision": 0
+    },
+    {
+      "id": "96ef891f-583e-584a-b058-c9cbfe673a83",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "cb1b1109-5fef-599b-887b-f262d05376f8",
+      "coderID": "coder-a",
+      "startOffset": 53,
+      "endOffset": 154,
+      "seenRevision": 0
+    },
+    {
+      "id": "72a5caab-4289-506a-84e7-ff76e9532e25",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "328cf94c-ea6d-5af3-a6d8-539d74ad1c7a",
+      "coderID": "coder-b",
+      "startOffset": 53,
+      "endOffset": 154,
+      "seenRevision": 0
+    },
+    {
+      "id": "37706e90-4fb5-56c9-a1ee-f3047503ebb6",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "c05e33e2-93e1-510a-b5db-bc1f21963a4c",
+      "coderID": "coder-a",
+      "startOffset": 155,
+      "endOffset": 295,
+      "seenRevision": 0
+    },
+    {
+      "id": "5688bd73-5da3-571c-a10e-09e1eb726d2a",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-b",
+      "startOffset": 155,
+      "endOffset": 295,
+      "seenRevision": 0
+    },
+    {
+      "id": "244f9e41-5a32-5a25-89d7-9c4a30aa2ee9",
+      "turnID": "39c81d81-f439-5933-ba4f-13d470f32868",
+      "codeID": "a0000cbd-987b-532a-9bf9-79aa2d8e2db0",
+      "coderID": "coder-a",
+      "startOffset": 296,
+      "endOffset": 372,
+      "seenRevision": 0
+    },
+    {
+      "id": "0293123e-2d61-5acb-8dde-6273065d19f6",
+      "turnID": "e84a5a07-808e-5dbd-ac32-dbe60095d709",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 105,
+      "seenRevision": 1
+    },
+    {
+      "id": "0d4bdc38-a234-5b74-ad66-4add77e12183",
+      "turnID": "e84a5a07-808e-5dbd-ac32-dbe60095d709",
+      "codeID": "438e874e-73e7-55ba-97b0-2222a67ad808",
+      "coderID": "coder-a",
+      "startOffset": 106,
+      "endOffset": 216,
+      "seenRevision": 1
+    },
+    {
+      "id": "21770098-bc8b-5563-9bd8-11e77710efef",
+      "turnID": "e84a5a07-808e-5dbd-ac32-dbe60095d709",
+      "codeID": "15764f75-9988-5e1f-b210-b433be9fbd87",
+      "coderID": "coder-a",
+      "startOffset": 217,
+      "endOffset": 317,
+      "seenRevision": 0
+    },
+    {
+      "id": "635d3935-e66f-5734-bd05-84c2f540dae0",
+      "turnID": "e84a5a07-808e-5dbd-ac32-dbe60095d709",
+      "codeID": "db39ef1e-47d7-53c4-ad20-245fad544c2d",
+      "coderID": "coder-b",
+      "startOffset": 217,
+      "endOffset": 317,
+      "seenRevision": 0
+    },
+    {
+      "id": "35b1fa94-3a9d-5493-9507-0a217954a974",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-a",
+      "startOffset": 0,
+      "endOffset": 99,
+      "seenRevision": 0
+    },
+    {
+      "id": "f85c314b-b369-5ea7-bef6-37eb0533eff2",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-b",
+      "startOffset": 100,
+      "endOffset": 219,
+      "seenRevision": 0
+    },
+    {
+      "id": "99735762-f4a6-5456-9f78-b67d234bf31d",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "codeID": "dd4a1bf7-1cfd-5743-a7f3-352a3e1cc46f",
+      "coderID": "coder-a",
+      "startOffset": 220,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "5e67ad98-d21b-5fba-9c7e-54cbb3eee16c",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "codeID": "ad7d9861-a1e2-5d6a-bfc6-bc3226706028",
+      "coderID": "coder-b",
+      "startOffset": 220,
+      "endOffset": 333,
+      "seenRevision": 0
+    },
+    {
+      "id": "35a447f5-182c-54d3-91f8-df18f0e28e2e",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "codeID": "2a44cd41-457d-52ce-953c-722e0ce0baf9",
+      "coderID": "coder-a",
+      "startOffset": 334,
+      "endOffset": 405,
+      "seenRevision": 0
+    }
+  ],
+  "notes": [
+    {
+      "id": "a090a39f-c07d-51d5-a68c-a83fdce15910",
+      "turnID": "732b8713-1bba-5200-87ad-52d2b2991714",
+      "startOffset": 91,
+      "endOffset": 201,
+      "body": "context only; probably no code needed",
+      "authorCoderID": "coder-a"
+    },
+    {
+      "id": "2b9ad851-7c14-5820-9b6c-24cd5ae2ddac",
+      "turnID": "09ae74ed-d5c2-59e1-99bc-f43649808d13",
+      "startOffset": 209,
+      "endOffset": 268,
+      "body": "possible Student anxiety or Motivation? discuss",
+      "authorCoderID": "coder-b"
+    },
+    {
+      "id": "78c7cb23-8b6d-5872-9649-4c3d1051c1e4",
+      "turnID": "b96dfa23-fa64-5726-8762-09be36767eb3",
+      "startOffset": 159,
+      "endOffset": 280,
+      "body": "ambivalent; revisit after interview 3",
+      "authorCoderID": "coder-a"
+    },
+    {
+      "id": "cfac556e-0542-551b-934e-40481ac9cd68",
+      "turnID": "16144c5b-d4b6-5535-b3d9-15739e00c4bd",
+      "startOffset": 191,
+      "endOffset": 300,
+      "body": "workaround or policy friction? check revised definition",
+      "authorCoderID": "coder-b"
+    },
+    {
+      "id": "86383e17-129e-509b-9c8f-dfc2baf4303f",
+      "turnID": "353b0bee-b46c-549f-91e1-943584d4dd22",
+      "startOffset": 64,
+      "endOffset": 163,
+      "body": "strong quote for trust theme",
+      "authorCoderID": "coder-a"
+    },
+    {
+      "id": "e9d63265-55fe-5666-8dfc-01649e7054b1",
+      "turnID": "98dd77fc-e992-5659-84f1-6557fc97a1ac",
+      "startOffset": 67,
+      "endOffset": 222,
+      "body": "long wait reads as policy friction, not support",
+      "authorCoderID": "coder-b"
+    },
+    {
+      "id": "515a9906-3383-56ec-b491-c764f22d3afe",
+      "turnID": "29bd06a9-dc6f-599a-92d5-21a0f12e466f",
+      "startOffset": 183,
+      "endOffset": 334,
+      "body": "policy workaround; may fall outside Workarounds after revision",
+      "authorCoderID": "coder-a"
+    },
+    {
+      "id": "adb280b5-7c6b-5fcd-8bf6-3dec4aa0bcfb",
+      "turnID": "4e67d0f1-fe61-5952-82a3-08783360290d",
+      "startOffset": 100,
+      "endOffset": 219,
+      "body": "good illustrative quote for ethics section",
+      "authorCoderID": "coder-b"
+    }
+  ]
+}

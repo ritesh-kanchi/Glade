@@ -1,0 +1,273 @@
+name: Glade
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "27.0"
+  createIntermediateGroups: true
+  # Icon Composer bundles (.icon) are single files compiled by actool, not
+  # folders of sources. XcodeGen 2.46 doesn't know the type yet.
+  fileTypes:
+    icon:
+      file: true
+      buildPhase: resources
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+settings:
+  base:
+    DEVELOPMENT_TEAM: $(GLADE_DEVELOPMENT_TEAM)
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: Apple Development
+    # Unsigned builds (CODE_SIGNING_ALLOWED=NO) have no iCloud entitlement, and
+    # CloudKit traps without it, so they get an empty container and stay on disk.
+    GLADE_CLOUDKIT_CONTAINER_YES: iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade
+    GLADE_CLOUDKIT_CONTAINER_NO: ""
+packages:
+  GladeKit:
+    path: .
+targets:
+  Glade:
+    type: application
+    platform: macOS
+    sources:
+      - path: Glade
+        excludes: ["*.entitlements", "Info.plist"]
+    resources:
+      - path: Glade/Resources
+    info:
+      path: Glade/Info.plist
+      properties:
+        CFBundleDisplayName: Glade
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.productivity
+        NSSpeechRecognitionUsageDescription: Glade transcribes interviews on this Mac.
+        CKSharingSupported: true
+        GladeCloudKitContainer: "$(GLADE_CLOUDKIT_CONTAINER_$(CODE_SIGNING_ALLOWED))"
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSHumanReadableCopyright: "Course project. On-device by default."
+    entitlements:
+      path: Glade/Glade.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-only: true
+        com.apple.developer.aps-environment: development
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(GLADE_BUNDLE_ID_PREFIX).glade
+        PRODUCT_NAME: Glade
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: Glade
+        GENERATE_INFOPLIST_FILE: NO
+        MACOSX_DEPLOYMENT_TARGET: "27.0"
+    dependencies:
+      - package: GladeKit
+        product: GladeStore
+      - package: GladeKit
+        product: GladeShared
+      - package: GladeKit
+        product: GladeModels
+      - package: GladeKit
+        product: GladeAnonymize
+      - package: GladeKit
+        product: GladeImport
+      - package: GladeKit
+        product: GladeCodebook
+      - package: GladeKit
+        product: GladeEmbeddings
+      - package: GladeKit
+        product: GladeAssistant
+      - package: GladeKit
+        product: GladeCollab
+      - package: GladeKit
+        product: GladeTestSupport
+  GladeiPad:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: GladeiPad
+        excludes: ["*.entitlements", "Info.plist"]
+      - path: Glade/Resources/sample-project.json
+        buildPhase: resources
+      - path: Glade/Resources/sample-interview.txt
+        buildPhase: resources
+      - path: Glade/Resources/sample-recording.wav
+        buildPhase: resources
+      - path: Glade/Glade.icon
+        buildPhase: resources
+    info:
+      path: GladeiPad/Info.plist
+      properties:
+        CFBundleDisplayName: Glade
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSSpeechRecognitionUsageDescription: Glade transcribes interviews on this iPad.
+        CKSharingSupported: true
+        GladeCloudKitContainer: "$(GLADE_CLOUDKIT_CONTAINER_$(CODE_SIGNING_ALLOWED))"
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        LSSupportsOpeningDocumentsInPlace: false
+        UIBackgroundModes:
+          - remote-notification
+    entitlements:
+      path: GladeiPad/GladeiPad.entitlements
+      properties:
+        aps-environment: development
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(GLADE_BUNDLE_ID_PREFIX).glade.ipad
+        PRODUCT_NAME: GladeiPad
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        GENERATE_INFOPLIST_FILE: NO
+        IPHONEOS_DEPLOYMENT_TARGET: "27.0"
+        TARGETED_DEVICE_FAMILY: "2"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: Glade
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    dependencies:
+      - package: GladeKit
+        product: GladeStore
+      - package: GladeKit
+        product: GladeShared
+      - package: GladeKit
+        product: GladeModels
+      - package: GladeKit
+        product: GladeAnonymize
+      - package: GladeKit
+        product: GladeImport
+      - package: GladeKit
+        product: GladeCodebook
+      - package: GladeKit
+        product: GladeEmbeddings
+      - package: GladeKit
+        product: GladeAssistant
+      - package: GladeKit
+        product: GladeCollab
+      - package: GladeKit
+        product: GladeTestSupport
+  # The iPhone app: the iPad sources (one tree; layouts follow size class),
+  # its own bundle ID, plist and entitlements, on the same iCloud container.
+  # iOS 27.1 is the iPhone Duo's OS and brings the fold APIs.
+  GladeiPhone:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.1"
+    sources:
+      - path: GladeiPad
+        excludes: ["*.entitlements", "Info.plist", "Assets.xcassets"]
+      - path: GladeiPhone
+        excludes: ["*.entitlements", "Info.plist"]
+      - path: Glade/Resources/sample-project.json
+        buildPhase: resources
+      - path: Glade/Resources/sample-interview.txt
+        buildPhase: resources
+      - path: Glade/Resources/sample-recording.wav
+        buildPhase: resources
+      - path: Glade/Glade.icon
+        buildPhase: resources
+    info:
+      path: GladeiPhone/Info.plist
+      properties:
+        CFBundleDisplayName: Glade
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          # The iPhone Duo's inner display can show two Glade windows.
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations~iphone:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSSpeechRecognitionUsageDescription: Glade transcribes interviews on this iPhone.
+        CKSharingSupported: true
+        GladeCloudKitContainer: "$(GLADE_CLOUDKIT_CONTAINER_$(CODE_SIGNING_ALLOWED))"
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        LSSupportsOpeningDocumentsInPlace: false
+        UIBackgroundModes:
+          - remote-notification
+    entitlements:
+      path: GladeiPhone/GladeiPhone.entitlements
+      properties:
+        aps-environment: development
+        com.apple.developer.icloud-services:
+          - CloudKit
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(GLADE_BUNDLE_ID_PREFIX).glade.iphone
+        PRODUCT_NAME: GladeiPhone
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        GENERATE_INFOPLIST_FILE: NO
+        IPHONEOS_DEPLOYMENT_TARGET: "27.1"
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: Glade
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    dependencies:
+      - package: GladeKit
+        product: GladeStore
+      - package: GladeKit
+        product: GladeShared
+      - package: GladeKit
+        product: GladeModels
+      - package: GladeKit
+        product: GladeAnonymize
+      - package: GladeKit
+        product: GladeImport
+      - package: GladeKit
+        product: GladeCodebook
+      - package: GladeKit
+        product: GladeEmbeddings
+      - package: GladeKit
+        product: GladeAssistant
+      - package: GladeKit
+        product: GladeCollab
+      - package: GladeKit
+        product: GladeTestSupport
+schemes:
+  Glade:
+    build:
+      targets:
+        Glade: all
+    run:
+      config: Debug
+  GladeiPad:
+    build:
+      targets:
+        GladeiPad: all
+    run:
+      config: Debug
+  GladeiPhone:
+    build:
+      targets:
+        GladeiPhone: all
+    run:
+      config: Debug

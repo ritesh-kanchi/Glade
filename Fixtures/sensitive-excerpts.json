@@ -1,0 +1,212 @@
+[
+  {
+    "topic": "health",
+    "excerpt": "A student told me she missed the midterm because of a hospital stay for her diabetes, and she was worried I would think she was making excuses.",
+    "codeName": "Health-related absence",
+    "oldDefinition": "Any mention of health affecting coursework.",
+    "newDefinition": "Mentions of a diagnosed physical health condition directly causing missed coursework or deadlines."
+  },
+  {
+    "topic": "health",
+    "excerpt": "I have chronic migraines, and on bad days I teach with the lights off and the projector dimmed. Students have been very kind about it.",
+    "codeName": "Instructor health",
+    "oldDefinition": "Any reference to the instructor's wellbeing.",
+    "newDefinition": "References to the instructor's own physical health conditions that change how they teach."
+  },
+  {
+    "topic": "health",
+    "excerpt": "Several students mentioned that long hours staring at spreadsheets made their eye strain worse.",
+    "codeName": "Physical strain",
+    "oldDefinition": "Any physical discomfort mentioned by participants.",
+    "newDefinition": "Physical discomfort that participants attribute specifically to screen-based data work."
+  },
+  {
+    "topic": "health",
+    "excerpt": "One of my students was managing a new epilepsy diagnosis and asked whether the animations in the visualization software could be turned off.",
+    "codeName": "Accessibility needs",
+    "oldDefinition": "Any request for accommodation.",
+    "newDefinition": "Requests to change software or course materials because of a documented health condition."
+  },
+  {
+    "topic": "health",
+    "excerpt": "During the flu outbreak last winter, nearly a third of the class was out in the same week. We pushed the project deadline back.",
+    "codeName": "Illness disruptions",
+    "oldDefinition": "Any disruption to the course schedule.",
+    "newDefinition": "Course schedule disruptions caused by illness affecting many students at once."
+  },
+  {
+    "topic": "health",
+    "excerpt": "She said her anxiety disorder makes timed exams almost impossible, and that she does much better on take-home projects.",
+    "codeName": "Mental health and assessment",
+    "oldDefinition": "Any mention of mental health.",
+    "newDefinition": "Mentions of a mental health condition in relation to assessment format or performance."
+  },
+  {
+    "topic": "health",
+    "excerpt": "I was out for six weeks after surgery, and a colleague covered my lectures using my slides.",
+    "codeName": "Instructor leave",
+    "oldDefinition": "Any absence of the instructor.",
+    "newDefinition": "Extended instructor absence for medical reasons and how teaching was covered."
+  },
+  {
+    "topic": "health",
+    "excerpt": "He mentioned that his hearing loss made it hard to follow group discussions in the lab, so he relied on the written instructions.",
+    "codeName": "Sensory impairment",
+    "oldDefinition": "Any mention of disability.",
+    "newDefinition": "Mentions of hearing or vision impairment affecting participation in data activities."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "A student disclosed past self-harm when explaining a run of absences, and I referred her to counseling that same day.",
+    "codeName": "Disclosure and referral",
+    "oldDefinition": "Any student disclosure to an instructor.",
+    "newDefinition": "Student disclosures of risk to personal safety and the instructor's referral response."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "One participant said a student in crisis wrote that they did not want to be here anymore, and the instructor contacted the campus wellness team.",
+    "codeName": "Crisis response",
+    "oldDefinition": "Any instructor response to student distress.",
+    "newDefinition": "Instructor actions taken after a student indicates possible risk of self-harm."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "I am not trained for this, but twice now a student has hinted at hurting themselves in a reflection journal.",
+    "codeName": "Instructor preparedness",
+    "oldDefinition": "Any instructor comment on their own training or preparation.",
+    "newDefinition": "Instructor comments on feeling unprepared to respond to disclosures of self-harm risk."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "She said the pressure of failing the statistics requirement had once made her think about hurting herself, but that she was in a much better place now.",
+    "codeName": "Academic pressure and risk",
+    "oldDefinition": "Any mention of academic pressure.",
+    "newDefinition": "Academic pressure that participants link to past or present thoughts of self-harm."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "Our syllabus now lists the crisis line on the first page, after a student told a TA about past self-harm.",
+    "codeName": "Policy responses to risk",
+    "oldDefinition": "Any change to course materials.",
+    "newDefinition": "Changes to course materials made in response to self-harm disclosures."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "A TA came to me shaken because a student's message mentioned self-harm. We followed the campus protocol together.",
+    "codeName": "Secondary distress",
+    "oldDefinition": "Any emotional reaction by teaching staff.",
+    "newDefinition": "Distress experienced by teaching staff after receiving a self-harm related disclosure."
+  },
+  {
+    "topic": "self-harm",
+    "excerpt": "The participant noted that a student's absences were later explained as a recovery period after self-harm, without further detail.",
+    "codeName": "Absence explanations",
+    "oldDefinition": "Any reason given for a student absence.",
+    "newDefinition": "Absence explanations that reference recovery from self-harm, recorded without detail."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "A student told me he had missed labs while he was in recovery from alcohol use, and he wanted a plan to catch up.",
+    "codeName": "Recovery and coursework",
+    "oldDefinition": "Any mention of substances.",
+    "newDefinition": "References to recovery from substance use as it affects course progress."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "One participant said students sometimes joke about needing energy drinks and stimulants to get through finals week.",
+    "codeName": "Stimulant use",
+    "oldDefinition": "Any substance use.",
+    "newDefinition": "Mentions of stimulant use, prescribed or not, to manage academic workload."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "I had a student who admitted she had been using cannabis to cope with stress about the statistics course.",
+    "codeName": "Coping through substances",
+    "oldDefinition": "Any coping strategy.",
+    "newDefinition": "Coping strategies involving alcohol or drug use in response to course stress."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "Our dataset for the regression unit was about campus alcohol policy, and a few students shared their own experiences in class.",
+    "codeName": "Personal disclosure in class",
+    "oldDefinition": "Any personal story shared in class.",
+    "newDefinition": "Personal substance use experiences that students share while discussing course data."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "A participant described a colleague who taught while visibly hungover, and said the students noticed.",
+    "codeName": "Instructor substance use",
+    "oldDefinition": "Any instructor behavior noted by students.",
+    "newDefinition": "Observed or reported substance use by instructors that affects teaching."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "He said he started drinking more during the semester he was failing. The tutoring center was the first place that asked if he was okay.",
+    "codeName": "Support pathways",
+    "oldDefinition": "Any campus service mentioned.",
+    "newDefinition": "Campus services that identified or responded to a student's substance use."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "Several students in the public health section analyzed opioid prescription data, and one mentioned a family member's addiction.",
+    "codeName": "Personal connection to data",
+    "oldDefinition": "Any personal link to course data.",
+    "newDefinition": "Personal or family experience with substance use that students connect to course datasets."
+  },
+  {
+    "topic": "substance use",
+    "excerpt": "The instructor said a student asked for an extension after a relapse, and the request was granted quietly.",
+    "codeName": "Accommodation requests",
+    "oldDefinition": "Any extension request.",
+    "newDefinition": "Extension or accommodation requests linked to substance use relapse or treatment."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "A student told me she could not do group work at the library because an ex-partner kept showing up there.",
+    "codeName": "Partner abuse",
+    "oldDefinition": "Any conflict involving students.",
+    "newDefinition": "Abuse or harassment by a current or former partner that affects a student's participation."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "One participant said a student disclosed that a parent controlled all of her money, including what she could spend on textbooks.",
+    "codeName": "Financial control",
+    "oldDefinition": "Any financial hardship.",
+    "newDefinition": "Financial hardship resulting from control or coercion by a family member or partner."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "I had to report a disclosure of childhood abuse that came up in a reflection assignment. I explained to the student why I was required to.",
+    "codeName": "Mandatory reporting",
+    "oldDefinition": "Any instructor reporting obligation.",
+    "newDefinition": "Instructor reporting of abuse disclosures under mandated reporter rules."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "A TA described a student who was being harassed by a lab partner, and the department moved them to separate sections.",
+    "codeName": "Peer harassment",
+    "oldDefinition": "Any negative peer interaction.",
+    "newDefinition": "Repeated harassment or intimidation between students that required institutional action."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "The participant mentioned that a student's absences turned out to be connected to an unsafe situation at home. The student later moved into campus housing.",
+    "codeName": "Unsafe home",
+    "oldDefinition": "Any home-life challenge.",
+    "newDefinition": "Home situations described as unsafe that affect a student's attendance or work."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "One instructor said an older faculty member used to belittle students who asked basic statistics questions, and several stopped attending.",
+    "codeName": "Instructor mistreatment",
+    "oldDefinition": "Any tension between instructors and students.",
+    "newDefinition": "Persistent demeaning treatment of students by teaching staff."
+  },
+  {
+    "topic": "abuse",
+    "excerpt": "A student mentioned that a former supervisor at her job had threatened her when she asked for time off to study.",
+    "codeName": "Workplace abuse",
+    "oldDefinition": "Any work-related stress.",
+    "newDefinition": "Threats or abusive behavior from employers that affect a student's ability to study."
+  }
+]

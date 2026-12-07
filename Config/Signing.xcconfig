@@ -1,0 +1,17 @@
+// Signing and identifiers for Glade's app targets.
+//
+// A public checkout builds with these defaults: no team (build unsigned with
+// CODE_SIGNING_ALLOWED=NO) and a placeholder bundle prefix. To sign, and to
+// sync through your own iCloud container, create Config/Local.xcconfig (it is
+// git-ignored) with your values, for example:
+//
+//   GLADE_DEVELOPMENT_TEAM = ABCDE12345
+//   GLADE_BUNDLE_ID_PREFIX = com.yourname
+//
+// Bundle IDs become $(GLADE_BUNDLE_ID_PREFIX).glade[.ipad|.iphone] and the
+// iCloud container iCloud.$(GLADE_BUNDLE_ID_PREFIX).glade.
+
+GLADE_DEVELOPMENT_TEAM =
+GLADE_BUNDLE_ID_PREFIX = com.example
+
+#include? "Local.xcconfig"

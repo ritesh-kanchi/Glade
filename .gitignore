@@ -1,0 +1,10 @@
+.build/
+.build-*/
+.claude/worktrees/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Personal signing values (team ID, bundle prefix); see Config/Signing.xcconfig.
+Config/Local.xcconfig

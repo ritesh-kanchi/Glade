@@ -1,0 +1,23 @@
+Interviewer: Thanks for agreeing to talk with me today. Could you introduce yourself for the recording?
+Dana Whitfield: Sure. My name is Dana Whitfield, and I teach introductory statistics at Pinecrest Valley College in Sacramento.
+I'm 41, and I have been teaching there for about eleven years.
+Interviewer: What does your teaching load look like right now?
+Dana Whitfield: I'm the only full-time statistics instructor on the Eastgate campus, so I teach four sections a term.
+Most of my students are nursing and business majors who need the course to transfer.
+
+Interviewer: How do students feel when they first walk into your class?
+Dana Whitfield: Nervous, mostly. A lot of them tell me on the first day that they are bad at math, and I spend the first two weeks trying to undo that.
+Interviewer: Which software do you use for the course?
+Dana Whitfield: We use a free spreadsheet program because the college stopped paying for the statistics package. It cannot do some of the tests in the textbook, so I wrote a few templates that do the calculations step by step.
+Interviewer: Have AI tools changed anything in your classroom?
+Dana Whitfield: They have. Starting September 12, 2022, I noticed students turning in explanations that sounded polished but did not match their own numbers.
+Now I ask them to circle the number in their output that supports each sentence they write.
+Interviewer: Do you trust those tools yourself?
+Dana Whitfield: For checking a formula, sometimes. For explaining what a confidence interval means, not at all. I have seen them get it wrong too many times.
+
+Interviewer: Is there a college policy on AI use?
+Dana Whitfield: There is, but it was written for English classes. It says students cannot use AI for any graded work, which makes no sense for a course where they are supposed to learn to check software output.
+Interviewer: If other instructors want to contact you about your templates, how should they reach you?
+Dana Whitfield: They can email me at dana.whitfield@pinecrest-valley.example.edu or call my office at (916) 555-0163. I am happy to share everything.
+Interviewer: Thank you. Is there anything else you would like to add before we stop?
+Dana Whitfield: Just that the students are capable. They mostly need someone to tell them that being careful counts as being good at math.
